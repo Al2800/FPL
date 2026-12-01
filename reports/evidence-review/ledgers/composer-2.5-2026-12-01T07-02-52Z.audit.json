@@ -1,0 +1,120 @@
+{
+  "accepted_claim_ids": [
+    "model:6cc9892abe7510cefe8655d104783bcd0fb256f6dd1861035f16493f8e7df555",
+    "model:0ae70d256616c9e17ce7ca4f97595841695dcfdd456d3408d6a215afcf086ab0",
+    "model:4ce3ef3584bea7102f9a2e56b9af8d9d8e1b13aee184c8018e0e20c5ade6f96d",
+    "model:c2fffce9c6ecb19d722cdbf4ab6291c4d14b5bc3d1d65251a0b21aac0e30d520",
+    "model:756a913937c6f3fb0c6cb5c02cc96de86cf5072e4fb113313bf8b033955926b9",
+    "model:6872b16e1b1ee79dd1bab676c5d83725e4f586f0e9e5edeb83ad02a5edacdc6e",
+    "model:4e31d26d91d5b3aaa686ab9eb3fc0fa559ebd6534bbfeeafe59764826990c59d",
+    "model:54d49ee3ae33871ec121963c036205b48f62746699f20734f0f42df5c8d491c7",
+    "model:9a42c7674a4cca792d3b965368bc692719b17f417a6685766a36267c5ea2b48a"
+  ],
+  "available_at": "2026-12-01T07:02:52Z",
+  "bound_packet_sha256": "65eba1feb8c6f6f9707789e0cbf6533baf9fdffa57ac872e10b8bc6badcd3651",
+  "candidate_claim_bindings": {
+    "model:0260069bd5999fd4381928ec00c307ecd8063e2d369a78b055765df93f8d3cd3": "model:c2fffce9c6ecb19d722cdbf4ab6291c4d14b5bc3d1d65251a0b21aac0e30d520",
+    "model:26716ebab10be075887e8f7d8bd25f147643d5cc4c7ed095232a93747bfce22e": "model:6872b16e1b1ee79dd1bab676c5d83725e4f586f0e9e5edeb83ad02a5edacdc6e",
+    "model:3df64602c1076f7c1c417a37a3565b078baa72461a795260ff27a3cb3fdd9798": "model:54d49ee3ae33871ec121963c036205b48f62746699f20734f0f42df5c8d491c7",
+    "model:6f1f262ac92afae8abe585289d83492332d9b99a92b193f59fd3a167036fb20c": "model:6cc9892abe7510cefe8655d104783bcd0fb256f6dd1861035f16493f8e7df555",
+    "model:78c370da49958cb9bdf9c577a2e425401654db7015c7c759b32280752dd59785": "model:756a913937c6f3fb0c6cb5c02cc96de86cf5072e4fb113313bf8b033955926b9",
+    "model:882a9d7c7a7c4e39e79ccbfd016967bf3d10eb9721af6af35bb82f626e1560fa": "model:9a42c7674a4cca792d3b965368bc692719b17f417a6685766a36267c5ea2b48a",
+    "model:cca7d80838a03fbbf5f63648945e59f2707238f692157f85b8a039a655e83fcf": "model:4e31d26d91d5b3aaa686ab9eb3fc0fa559ebd6534bbfeeafe59764826990c59d",
+    "model:ceaf67ec43751392ef610404b857013bf3efde4ce58a991841f695ce4990bfab": "model:0ae70d256616c9e17ce7ca4f97595841695dcfdd456d3408d6a215afcf086ab0",
+    "model:df64b4b618e65594f91ed251521612b7cc5d1fc3c8c7c46030923b5d063d281a": "model:4ce3ef3584bea7102f9a2e56b9af8d9d8e1b13aee184c8018e0e20c5ade6f96d"
+  },
+  "content_sha256": "9c05e4065b23d25a8c21792e61e573bcac8070795537d97586e8a49a9d36a5ea",
+  "coverage": {
+    "catalogue_club_count": 21,
+    "coverage_gaps": [],
+    "searched_club_count": 21,
+    "watchlist_player_count": 289
+  },
+  "decision_trace": [
+    {
+      "alternatives_rejected": [
+        "Emit Semenyo unavailable from Napoli team news (stale vs 72h gate)",
+        "Emit Cash available from Villa Ipswich team news (stale vs 72h gate)",
+        "Emit Savio unavailable from Spurs 27 Nov pages (stale)",
+        "Emit E.Le F\u00e9e unavailable without SAFC published_at",
+        "Emit Cherki minutes claim without City official page in-window"
+      ],
+      "boundary_id": "lane_a_candidate_selection",
+      "confidence": 0.84,
+      "conflicting_claim_ids": [],
+      "decision": "emit_nine_candidates_raya_bogle_liverpool_brentford_palace",
+      "falsifiers": [
+        "Maresca names Semenyo in Leeds squad",
+        "Le Bris official page clears E.Le F\u00e9e before GW13 deadline",
+        "Iraola clears Gakpo for Sunderland",
+        "Farke confirms Bogle ban lifted early"
+      ],
+      "rationale": "72h ISO leads admit Arsenal Raya start/Rice dead-leg, Leeds Bogle unavailable, Liverpool derby Gakpo/Gravenberch/Munoz refresh, Palace Tomiyasu training-but-early, and Brentford Wilson/Yarmoliuk knocks. City Leeds preview retained as metadata only (no availability claim). Skip stale Cash/Semenyo/Savio/Yalcouye/Sarr pages outside the gate; SAFC/Forest/United/Newcastle/Bournemouth empties or cookie walls yield no admit-ready E.Le F\u00e9e page.",
+      "supporting_claim_ids": [
+        "model:6872b16e1b1ee79dd1bab676c5d83725e4f586f0e9e5edeb83ad02a5edacdc6e",
+        "model:4e31d26d91d5b3aaa686ab9eb3fc0fa559ebd6534bbfeeafe59764826990c59d",
+        "model:9a42c7674a4cca792d3b965368bc692719b17f417a6685766a36267c5ea2b48a",
+        "model:54d49ee3ae33871ec121963c036205b48f62746699f20734f0f42df5c8d491c7",
+        "model:6cc9892abe7510cefe8655d104783bcd0fb256f6dd1861035f16493f8e7df555",
+        "model:0ae70d256616c9e17ce7ca4f97595841695dcfdd456d3408d6a215afcf086ab0",
+        "model:4ce3ef3584bea7102f9a2e56b9af8d9d8e1b13aee184c8018e0e20c5ade6f96d",
+        "model:756a913937c6f3fb0c6cb5c02cc96de86cf5072e4fb113313bf8b033955926b9",
+        "model:c2fffce9c6ecb19d722cdbf4ab6291c4d14b5bc3d1d65251a0b21aac0e30d520"
+      ]
+    }
+  ],
+  "discovery_binding_verified": true,
+  "discovery_sha256": "b9ea5c2e87e337c4f1e9bce87b9448fd3a05893557bca5856538040f64ffca42",
+  "duplicate_claim_ids": [],
+  "fetched_documents": [
+    {
+      "source_hash_sha256": "14403baaaa835fbafe3defdd0e25fce6b27b6ac7c696d9c0d974d854e3becea6",
+      "source_url": "https://www.arsenal.com/news/team-news-raya-back-rice-out-for-man-city-game-avJs16B5u48x"
+    },
+    {
+      "source_hash_sha256": "833c6e1c33adf3ce7561eb9788f97854192eb9688f274fef924291a443d65581",
+      "source_url": "https://www.brentfordfc.com/en/news/first-team-keith-andrews-callum-wislon-yehor-yarmoliuk-injury-update"
+    },
+    {
+      "source_hash_sha256": "cee84b69c95de99444b4a67fa3a6aeeffdae45f4724f384f1538e205a0fe202f",
+      "source_url": "https://www.cpfc.co.uk/news/first-team/frank-on-tomiyasu-fitness-mateta-return/"
+    },
+    {
+      "source_hash_sha256": "7d16281280eb08f012270c3f9f70f187485ff49cc8158943052cde53f7b1717e",
+      "source_url": "https://www.leedsunited.com/en/news/no-fresh-concerns-says-farke-as-squad-prepares-for-manchester-city-without-suspended-man"
+    },
+    {
+      "source_hash_sha256": "cb8ba68ecf47d6a132787157ac2fbc843a1bdcc383e6c2bbf47e99cee666d23c",
+      "source_url": "https://www.liverpoolfc.com/news/everton-v-liverpool-merseyside-derby-team-news-112026"
+    }
+  ],
+  "model": {
+    "display_name": "Composer 2.5",
+    "id": "composer-2.5"
+  },
+  "model_run_sha256": "2b84a1b771c4fce68dbfbbeb21691751d50e503dfc1435c77d266fc710fe481b",
+  "observed_at": "2026-12-01T07:02:52Z",
+  "prior_ledger_sha256": "3818e693dc9b99de40795f636fe3c6b7c7b4d0b0fbb9e6beaa5230eaae087be1",
+  "prompt": {
+    "path": "prompts/daily-news-research/v1.md",
+    "sha256": "aa16a74c772ee86f38f4b4224a62f1bcf63c5048169584e409d8cb4b85c4a380",
+    "version": "v1"
+  },
+  "prompt_sha256_verified": "aa16a74c772ee86f38f4b4224a62f1bcf63c5048169584e409d8cb4b85c4a380",
+  "rejected_claims": [],
+  "resulting_ledger_sha256": "016039dfef96775a282278569ec0c1e2467ab5b7a101992c3bf7acd0169cf132",
+  "run_id": "composer-2.5:2026-12-01T07:02:52Z",
+  "schema_version": "model-evidence-ingest-audit-v1",
+  "signal_checks": {
+    "acceptance_rate": 1.0,
+    "accepted_count": 9,
+    "candidate_count": 9,
+    "decision_trace_count": 1,
+    "decision_trace_linked_count": 1,
+    "duplicate_count": 0,
+    "rejected_count": 0,
+    "review_flags": []
+  },
+  "source_policy": "model_assisted_ephemeral_citation",
+  "status": "complete"
+}
