@@ -1,0 +1,139 @@
+{
+  "accepted_claim_ids": [
+    "model:be6b09c4db790be85ff97cb6c58b63fcfc92a97b66f4bf89a6098d8425992bb1",
+    "model:4beee95e0addfd9980a073ff01f83d0c67f8b5771be5b830a4862c6bd3f6d14c",
+    "model:74c879ad50bee86f7a7a5eb0f421867660bc03a1bc29892214e50d6d6787d2f1",
+    "model:b4b118109ac14ffe778ed800a214b5dcfb4e0a4f9ab363f63231a0af57209f3c",
+    "model:58f9580b46fc90a9bd8dbfd15f8c76903d773d28d57049c40c14b2dadddedd88",
+    "model:67bde2d7109fa0cb0890a6e2e3648a7bb99a577d39a87f567fc8c58f07c042b3",
+    "model:314628b44742b54972a1d57512d52e147f8f81be1c4c7b50f475c3db48434751",
+    "model:11a1c16428d7ef378700df92db1d25cc651c6ec5f9a3fa8d134f134ecfdf5995",
+    "model:58cce80915252f729dfdb08941b174669b125fcaa55d586768dd0b5e50661ef4",
+    "model:7e0795ff0c3ff2ce7965b110c8ac1c9e96d273a1fa26676c490a894e1b222d04",
+    "model:affff5ed3cb9caf241ab71b8c2f1e260cc7d79af76d9b5422172659b4df878fc"
+  ],
+  "available_at": "2026-12-02T07:04:19Z",
+  "bound_packet_sha256": "65eba1feb8c6f6f9707789e0cbf6533baf9fdffa57ac872e10b8bc6badcd3651",
+  "candidate_claim_bindings": {
+    "cand-2026-12-02-bogle-unavailable": "model:be6b09c4db790be85ff97cb6c58b63fcfc92a97b66f4bf89a6098d8425992bb1",
+    "cand-2026-12-02-dunk-unavailable": "model:58f9580b46fc90a9bd8dbfd15f8c76903d773d28d57049c40c14b2dadddedd88",
+    "cand-2026-12-02-gakpo-unavailable": "model:67bde2d7109fa0cb0890a6e2e3648a7bb99a577d39a87f567fc8c58f07c042b3",
+    "cand-2026-12-02-gravenberch-unavailable": "model:314628b44742b54972a1d57512d52e147f8f81be1c4c7b50f475c3db48434751",
+    "cand-2026-12-02-joaopedro-unavailable": "model:affff5ed3cb9caf241ab71b8c2f1e260cc7d79af76d9b5422172659b4df878fc",
+    "cand-2026-12-02-raya-available": "model:58cce80915252f729dfdb08941b174669b125fcaa55d586768dd0b5e50661ef4",
+    "cand-2026-12-02-rice-doubtful": "model:7e0795ff0c3ff2ce7965b110c8ac1c9e96d273a1fa26676c490a894e1b222d04",
+    "cand-2026-12-02-ruggeri-unavailable": "model:11a1c16428d7ef378700df92db1d25cc651c6ec5f9a3fa8d134f134ecfdf5995",
+    "cand-2026-12-02-tomiyasu-doubtful": "model:4beee95e0addfd9980a073ff01f83d0c67f8b5771be5b830a4862c6bd3f6d14c",
+    "cand-2026-12-02-wilson-unavailable": "model:74c879ad50bee86f7a7a5eb0f421867660bc03a1bc29892214e50d6d6787d2f1",
+    "cand-2026-12-02-yarmoliuk-doubtful": "model:b4b118109ac14ffe778ed800a214b5dcfb4e0a4f9ab363f63231a0af57209f3c"
+  },
+  "content_sha256": "cda2f4e2158f799a98b97e1eb570db967abafc6133b36bbc2210be641a564abc",
+  "coverage": {
+    "catalogue_club_count": 21,
+    "coverage_gaps": [],
+    "searched_club_count": 21,
+    "watchlist_player_count": 298
+  },
+  "decision_trace": [
+    {
+      "alternatives_rejected": [
+        "Yarmoliuk available without recovery_condition",
+        "City Cherki injury claim from tactical presser only",
+        "SAFC E.Le F\u00e9e claim without published_at",
+        "Spurs Savio pages outside 72h gate",
+        "United/Forest/Newcastle/Bournemouth/Hull/Coventry/Everton/Fulham empty or cookie-walled"
+      ],
+      "boundary_id": "lane_a_candidate_selection",
+      "confidence": 0.85,
+      "conflicting_claim_ids": [],
+      "decision": "emit_eleven_candidates_arsenal_brentford_liverpool_leeds_palace_brighton_villa_chelsea",
+      "falsifiers": [
+        "Arteta starts Rice at Brentford",
+        "Iraola names Gakpo in Sunderland XI",
+        "Alonso starts Jo\u00e3o Pedro vs Palace",
+        "Farke confirms Bogle available before GW14 deadline",
+        "Official SAFC ISO page clears E.Le F\u00e9e before 13 Dec"
+      ],
+      "rationale": "72h ISO leads support Raya available after City, Rice still uncertain for Brentford, Wilson hard miss vs Arsenal, Yarmoliuk soft near-return, Liverpool Gakpo/Gravenberch still out for Sunderland, Leeds Bogle suspension for City, Palace Tomiyasu early, Brighton Dunk out, Villa Ruggeri still out despite progressive training, and Chelsea Jo\u00e3o Pedro still not cleared for Palace.",
+      "supporting_claim_ids": [
+        "model:58cce80915252f729dfdb08941b174669b125fcaa55d586768dd0b5e50661ef4",
+        "model:7e0795ff0c3ff2ce7965b110c8ac1c9e96d273a1fa26676c490a894e1b222d04",
+        "model:74c879ad50bee86f7a7a5eb0f421867660bc03a1bc29892214e50d6d6787d2f1",
+        "model:b4b118109ac14ffe778ed800a214b5dcfb4e0a4f9ab363f63231a0af57209f3c",
+        "model:67bde2d7109fa0cb0890a6e2e3648a7bb99a577d39a87f567fc8c58f07c042b3",
+        "model:314628b44742b54972a1d57512d52e147f8f81be1c4c7b50f475c3db48434751",
+        "model:be6b09c4db790be85ff97cb6c58b63fcfc92a97b66f4bf89a6098d8425992bb1",
+        "model:4beee95e0addfd9980a073ff01f83d0c67f8b5771be5b830a4862c6bd3f6d14c",
+        "model:58f9580b46fc90a9bd8dbfd15f8c76903d773d28d57049c40c14b2dadddedd88",
+        "model:11a1c16428d7ef378700df92db1d25cc651c6ec5f9a3fa8d134f134ecfdf5995",
+        "model:affff5ed3cb9caf241ab71b8c2f1e260cc7d79af76d9b5422172659b4df878fc"
+      ]
+    }
+  ],
+  "discovery_binding_verified": true,
+  "discovery_sha256": "8d21e390b814122689bc5e26632f5aee3d5cf0e5d87219654cd51290cd20291f",
+  "duplicate_claim_ids": [],
+  "fetched_documents": [
+    {
+      "source_hash_sha256": "abc42bb6a91b2366612425b73e49e85a6a44666de71595e4aa4db393b875e700",
+      "source_url": "https://www.arsenal.com/news/mikel-arteta-issues-update-on-declan-rice-aFxGi3A1HS2s"
+    },
+    {
+      "source_hash_sha256": "f272522c40cfcd23ee36c91bf6def89541a8713c3887a222817121a23aed0c0c",
+      "source_url": "https://www.avfc.co.uk/news/2026/december/01/prematch-team-news-for-everton-encounter/"
+    },
+    {
+      "source_hash_sha256": "b7cddee12b880dd5fa9e47ec23009d56da83ad2b05838ca3238c8457ae239c64",
+      "source_url": "https://www.brentfordfc.com/en/news/first-team-callum-wilson-injury-update-brentford-v-arsenal-premier-league-02-12-2026"
+    },
+    {
+      "source_hash_sha256": "dd3a555fefd00fca6191554748ac098e06c921c44be8b8a744cfbd568a3590a8",
+      "source_url": "https://www.brightonandhovealbion.com/media-article/bournemouth-team-news-dunk-misses-out"
+    },
+    {
+      "source_hash_sha256": "5aaacb8c8785d46298be239ac8f32c1b1d9c6c2530623c51bc10b7394f16252d",
+      "source_url": "https://www.chelseafc.com/en/news/article/all-you-need-to-know-chelsea-vs-crystal-palace-021226?ssoc=1"
+    },
+    {
+      "source_hash_sha256": "90c15830ec28577015a18f3181f463db8b1b342c08641945e4f4d273668ec35b",
+      "source_url": "https://www.cpfc.co.uk/news/first-team/frank-on-tomiyasu-fitness-mateta-return/"
+    },
+    {
+      "source_hash_sha256": "140a1993690b97215d61a253725b25ff1aa93d22ada89e44e276184d4ce15603",
+      "source_url": "https://www.leedsunited.com/en/news/no-fresh-concerns-says-farke-as-squad-prepares-for-manchester-city-without-suspended-man"
+    },
+    {
+      "source_hash_sha256": "af639fa958342dbccb9f419792ccd71eac69406c8742e544e7ee11391389d7ad",
+      "source_url": "https://www.liverpoolfc.com/news/liverpool-sunderland-team-news-premier-league"
+    }
+  ],
+  "model": {
+    "display_name": "Composer 2.5",
+    "id": "composer-2.5"
+  },
+  "model_run_sha256": "05e4e7e9f9aa57f55b99c44b5c3c391a52f89d0c9b47a5f4ae83ef0d2794042e",
+  "observed_at": "2026-12-02T07:04:19Z",
+  "prior_ledger_sha256": "016039dfef96775a282278569ec0c1e2467ab5b7a101992c3bf7acd0169cf132",
+  "prompt": {
+    "path": "prompts/daily-news-research/v1.md",
+    "sha256": "aa16a74c772ee86f38f4b4224a62f1bcf63c5048169584e409d8cb4b85c4a380",
+    "version": "v1"
+  },
+  "prompt_sha256_verified": "aa16a74c772ee86f38f4b4224a62f1bcf63c5048169584e409d8cb4b85c4a380",
+  "rejected_claims": [],
+  "resulting_ledger_sha256": "dd5ed4435d1c594d45b19a0f0961a60cad4bfdb1b323b08ac9667df28c211056",
+  "run_id": "composer-2.5:2026-12-02T07:04:19Z",
+  "schema_version": "model-evidence-ingest-audit-v1",
+  "signal_checks": {
+    "acceptance_rate": 1.0,
+    "accepted_count": 11,
+    "candidate_count": 11,
+    "decision_trace_count": 1,
+    "decision_trace_linked_count": 1,
+    "duplicate_count": 0,
+    "rejected_count": 0,
+    "review_flags": []
+  },
+  "source_policy": "model_assisted_ephemeral_citation",
+  "status": "complete"
+}
