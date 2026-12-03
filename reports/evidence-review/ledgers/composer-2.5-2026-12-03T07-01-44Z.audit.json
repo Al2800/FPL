@@ -1,0 +1,190 @@
+{
+  "accepted_claim_ids": [
+    "model:102b1b9d891c378023a834ededa7afdf2f1b05da45dbb365a74aca723edb7a9e",
+    "model:b582c72c3eae750be0cc0bac570c115cb976f40b62743ffd5fb209436575c72d",
+    "model:6844e67823b2254c2e315cb7728e8f6db135f3a2e7f5e807dcf66a6ba5e79ee7",
+    "model:42c157401416326a502fafaea5e4e42f67b62a2260f207d69ad29318ecd2fd53",
+    "model:aaf441313c82e73b4bc513b50ae65c23c0de33f40954cfe56225e9f6ecbb72b7",
+    "model:f46efdf8a1d69ca1beb1a8f787d138bd77e62c52823e32895de33f7e07a2da7d",
+    "model:53d0b96f6e7d68a4d51812089df491cde29b668d4499c3ae84b1fb2515163484",
+    "model:133ddd14063dfd1b13918febdabfc275db1113a58d47087ad0f867a66f6a785f",
+    "model:3c01e5681be127a8d09b73853b654e74a6f4be6a80e42ac9b2a3c358121e82c1",
+    "model:b8af9781926263b9dc6eae18c151c5527b91ee64c6573cc72b2039956a392003",
+    "model:bd099bd3f5cd3d9d1729f6728fc164ab3611f443cb140bce18185840350ae536",
+    "model:ad47c428fbcf7424c966cd1480f12a949f7fc4fbf0a8a398b4b16fc13d8bfa1b"
+  ],
+  "available_at": "2026-12-03T07:01:44Z",
+  "bound_packet_sha256": "65eba1feb8c6f6f9707789e0cbf6533baf9fdffa57ac872e10b8bc6badcd3651",
+  "candidate_claim_bindings": {
+    "cand:2026-12-03:bergvall-available": "model:53d0b96f6e7d68a4d51812089df491cde29b668d4499c3ae84b1fb2515163484",
+    "cand:2026-12-03:bogle-unavailable-city": "model:bd099bd3f5cd3d9d1729f6728fc164ab3611f443cb140bce18185840350ae536",
+    "cand:2026-12-03:dunk-unavailable": "model:b582c72c3eae750be0cc0bac570c115cb976f40b62743ffd5fb209436575c72d",
+    "cand:2026-12-03:gakpo-unavailable": "model:6844e67823b2254c2e315cb7728e8f6db135f3a2e7f5e807dcf66a6ba5e79ee7",
+    "cand:2026-12-03:gravenberch-unavailable": "model:42c157401416326a502fafaea5e4e42f67b62a2260f207d69ad29318ecd2fd53",
+    "cand:2026-12-03:joao-pedro-unavailable": "model:f46efdf8a1d69ca1beb1a8f787d138bd77e62c52823e32895de33f7e07a2da7d",
+    "cand:2026-12-03:rice-available": "model:c927254766e179c2fe8cd33824a6af78819dae8f575911497448be375049744f",
+    "cand:2026-12-03:ruggeri-unavailable": "model:aaf441313c82e73b4bc513b50ae65c23c0de33f40954cfe56225e9f6ecbb72b7",
+    "cand:2026-12-03:savio-unavailable": "model:133ddd14063dfd1b13918febdabfc275db1113a58d47087ad0f867a66f6a785f",
+    "cand:2026-12-03:semenyo-available": "model:205bdadc617a96cc75a5a8735dd855999a3c0b776432544e51a34d7fc9de7b14",
+    "cand:2026-12-03:tel-unavailable": "model:3c01e5681be127a8d09b73853b654e74a6f4be6a80e42ac9b2a3c358121e82c1",
+    "cand:2026-12-03:tomiyasu-doubtful": "model:102b1b9d891c378023a834ededa7afdf2f1b05da45dbb365a74aca723edb7a9e",
+    "cand:2026-12-03:tosin-available": "model:b8af9781926263b9dc6eae18c151c5527b91ee64c6573cc72b2039956a392003",
+    "cand:2026-12-03:wilson-unavailable": "model:ad47c428fbcf7424c966cd1480f12a949f7fc4fbf0a8a398b4b16fc13d8bfa1b",
+    "cand:2026-12-03:yarmoliuk-available": "model:86e411d39bd3e78b5e9afe26ee2d0e8f7986ee0228701d9e4f480ed652bef2a2"
+  },
+  "content_sha256": "b04423ef9c8a442a17809e1c9b3e7f8db9b8ac39ee17f255047288080dc7a54b",
+  "coverage": {
+    "catalogue_club_count": 21,
+    "coverage_gaps": [],
+    "searched_club_count": 21,
+    "watchlist_player_count": 298
+  },
+  "decision_trace": [
+    {
+      "alternatives_rejected": [
+        "Invent SAFC published_at for E.Le F\u00e9e knee timeline",
+        "Admit Cherki injury claim from bench/rotation return",
+        "Force Fulham Bobb surgery claim without fulhamfc.com ISO lead in discovery",
+        "Treat Man Utd Cloudflare-empty coverage as availability assertions"
+      ],
+      "boundary_id": "lane_a_candidate_selection",
+      "confidence": 0.84,
+      "conflicting_claim_ids": [],
+      "decision": "emit_fifteen_candidates_city_arsenal_brentford_liverpool_chelsea_brighton_villa_palace_leeds_spurs",
+      "falsifiers": [
+        "Semenyo flagged injured again before GW14",
+        "Rice reinjures and misses Spurs",
+        "FPL keeps Bogle suspended past GW14 deadline",
+        "Official SAFC ISO page clears E.Le F\u00e9e before 13 Dec"
+      ],
+      "rationale": "Within the 72h ISO gate, City returns Semenyo to the matchday squad, Arsenal select Rice among Brentford substitutes, Brentford confirm Wilson out and Yarmoliuk back, Liverpool still without Gakpo/Gravenberch, Chelsea still without Jo\u00e3o Pedro, Brighton Dunk out, Villa Ruggeri still out, Palace Tomiyasu early, Leeds confirm Bogle sits City, and Spurs list Savio/Tel out with Bergvall and Tosin available.",
+      "supporting_claim_ids": [
+        "model:205bdadc617a96cc75a5a8735dd855999a3c0b776432544e51a34d7fc9de7b14",
+        "model:c927254766e179c2fe8cd33824a6af78819dae8f575911497448be375049744f",
+        "model:86e411d39bd3e78b5e9afe26ee2d0e8f7986ee0228701d9e4f480ed652bef2a2",
+        "model:ad47c428fbcf7424c966cd1480f12a949f7fc4fbf0a8a398b4b16fc13d8bfa1b",
+        "model:f46efdf8a1d69ca1beb1a8f787d138bd77e62c52823e32895de33f7e07a2da7d",
+        "model:6844e67823b2254c2e315cb7728e8f6db135f3a2e7f5e807dcf66a6ba5e79ee7",
+        "model:42c157401416326a502fafaea5e4e42f67b62a2260f207d69ad29318ecd2fd53",
+        "model:b582c72c3eae750be0cc0bac570c115cb976f40b62743ffd5fb209436575c72d",
+        "model:aaf441313c82e73b4bc513b50ae65c23c0de33f40954cfe56225e9f6ecbb72b7",
+        "model:102b1b9d891c378023a834ededa7afdf2f1b05da45dbb365a74aca723edb7a9e",
+        "model:bd099bd3f5cd3d9d1729f6728fc164ab3611f443cb140bce18185840350ae536",
+        "model:133ddd14063dfd1b13918febdabfc275db1113a58d47087ad0f867a66f6a785f",
+        "model:3c01e5681be127a8d09b73853b654e74a6f4be6a80e42ac9b2a3c358121e82c1",
+        "model:53d0b96f6e7d68a4d51812089df491cde29b668d4499c3ae84b1fb2515163484",
+        "model:b8af9781926263b9dc6eae18c151c5527b91ee64c6573cc72b2039956a392003"
+      ]
+    }
+  ],
+  "discovery_binding_verified": true,
+  "discovery_sha256": "e91ee72438f0c765103051d81b69cb6452a9b6a36aa9d05e299b45c20b1cfbc7",
+  "duplicate_claim_ids": [],
+  "fetched_documents": [
+    {
+      "source_hash_sha256": "1b20e12b3b65b0134f6ebaaa6af8cf6a8ca49d8588c1a117c26a3756d0033f0f",
+      "source_url": "https://www.arsenal.com/news/team-news-saliba-back-in-as-one-of-five-changes-avLkm6A5J4OX"
+    },
+    {
+      "source_hash_sha256": "ade51b74212df357dbc142b42f534d2f3d93ff85a11ca7c3a8b2a425c53658f8",
+      "source_url": "https://www.avfc.co.uk/news/2026/december/01/prematch-team-news-for-everton-encounter/"
+    },
+    {
+      "source_hash_sha256": "6e2cc301c095a9afa904766b1ec5cf98ac4034c4d1b5bf04e3d550d5bf78c93f",
+      "source_url": "https://www.brentfordfc.com/en/news/first-team-confirmed-brentford-v-arsenal-premier-league-team-news-02-12-2026"
+    },
+    {
+      "source_hash_sha256": "8b986e0391923a7455b10b0ad1f7046c84cbf155ab91e90ad62fcf5d0b332a15",
+      "source_url": "https://www.brightonandhovealbion.com/media-article/bournemouth-team-news-dunk-misses-out"
+    },
+    {
+      "source_hash_sha256": "8bb5a4ef06ad1ab065471c0a09c586eae706323680439f2b708e2915745f7d53",
+      "source_url": "https://www.chelseafc.com/en/news/article/all-you-need-to-know-chelsea-vs-crystal-palace-021226?ssoc=1"
+    },
+    {
+      "source_hash_sha256": "7dae5b24866af16a7c8a8c12e4ca38c293d7e5a5633a18a426bafbf64f3da396",
+      "source_url": "https://www.cpfc.co.uk/news/first-team/frank-on-tomiyasu-fitness-mateta-return/"
+    },
+    {
+      "source_hash_sha256": "f0fcbc4c210b28b5b4eecabc2f958de499b3a7091bb26137fc905c6e54c47104",
+      "source_url": "https://www.leedsunited.com/en/news/two-changes-to-daniel-farkes-side-for-manchester-city-clash"
+    },
+    {
+      "source_hash_sha256": "c80a6d85214c37e305cd85f46dc894db40b5cf2855d3482be84504f13c13dffa",
+      "source_url": "https://www.liverpoolfc.com/news/liverpool-sunderland-team-news-premier-league"
+    },
+    {
+      "source_hash_sha256": "dda14300a073f4aa10884864cd3acb8666516bf54ce1397133cab60307548fd1",
+      "source_url": "https://www.mancity.com/news/mens/manchester-city-leeds-united-202627-team-news-63931825"
+    },
+    {
+      "source_hash_sha256": "c9646dddb7cba7c54b7548a2579eeb93a668fcdca4b5f7e4b67855664c01a006",
+      "source_url": "https://www.tottenhamhotspur.com/news/1269721/team-news-bergvall-tosin-available-maddison-latest-ahead-of-fulham"
+    }
+  ],
+  "model": {
+    "display_name": "Composer 2.5",
+    "id": "composer-2.5"
+  },
+  "model_run_sha256": "2deaaf0ea27a878ddcb82d735a8967aeb5356893cb5689c49afb6b95c98b3b1c",
+  "observed_at": "2026-12-03T07:01:44Z",
+  "prior_ledger_sha256": "dd5ed4435d1c594d45b19a0f0961a60cad4bfdb1b323b08ac9667df28c211056",
+  "prompt": {
+    "path": "prompts/daily-news-research/v1.md",
+    "sha256": "aa16a74c772ee86f38f4b4224a62f1bcf63c5048169584e409d8cb4b85c4a380",
+    "version": "v1"
+  },
+  "prompt_sha256_verified": "aa16a74c772ee86f38f4b4224a62f1bcf63c5048169584e409d8cb4b85c4a380",
+  "rejected_claims": [
+    {
+      "candidate_claim_id": "cand:2026-12-03:semenyo-available",
+      "claim_text": "Manchester City team news for Leeds lists Antoine Semenyo among the substitutes after just under two months out with a knee injury, marking his return to the matchday squad.",
+      "club_id": "manchester-city",
+      "player_uid": "player:2026-27:397",
+      "reasons": [
+        "recovery must supersede every unresolved absence or doubt"
+      ],
+      "source_url": "https://www.mancity.com/news/mens/manchester-city-leeds-united-202627-team-news-63931825",
+      "why_relevant": "Semenyo returns from injury into City matchday plans; relevant for GW14 ownership and transfer heat after long absence."
+    },
+    {
+      "candidate_claim_id": "cand:2026-12-03:yarmoliuk-available",
+      "claim_text": "Brentford confirmed team news states Yehor Yarmoliuk returns to the matchday squad for Arsenal after missing the Manchester United trip, listed among the substitutes.",
+      "club_id": "brentford",
+      "player_uid": "player:2026-27:102",
+      "reasons": [
+        "recovery must supersede every unresolved absence or doubt"
+      ],
+      "source_url": "https://www.brentfordfc.com/en/news/first-team-confirmed-brentford-v-arsenal-premier-league-team-news-02-12-2026",
+      "why_relevant": "Moves Yarmoliuk from soft doubt into selected availability for Brentford midweek and weekend plans."
+    },
+    {
+      "candidate_claim_id": "cand:2026-12-03:rice-available",
+      "claim_text": "Arsenal team news for Brentford states Declan Rice is fit enough to take his place among the substitutes after missing the Manchester City match with a dead leg.",
+      "club_id": "arsenal",
+      "player_uid": "player:2026-27:13",
+      "reasons": [
+        "recovery must supersede every unresolved absence or doubt"
+      ],
+      "source_url": "https://www.arsenal.com/news/team-news-saliba-back-in-as-one-of-five-changes-avLkm6A5J4OX",
+      "why_relevant": "Updates Rice from uncertain/doubtful into selected matchday availability for midweek fixtures and GW14 planning."
+    }
+  ],
+  "resulting_ledger_sha256": "0f8edca19e4a7662503b6010d771d1443aa7d5bed7a79fec84b2984bfaeea0fd",
+  "run_id": "composer-2.5:2026-12-03T07:01:44Z",
+  "schema_version": "model-evidence-ingest-audit-v1",
+  "signal_checks": {
+    "acceptance_rate": 0.8,
+    "accepted_count": 12,
+    "candidate_count": 15,
+    "decision_trace_count": 1,
+    "decision_trace_linked_count": 1,
+    "duplicate_count": 0,
+    "rejected_count": 3,
+    "review_flags": [
+      "model_candidates_rejected"
+    ]
+  },
+  "source_policy": "model_assisted_ephemeral_citation",
+  "status": "degraded"
+}
