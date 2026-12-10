@@ -1,0 +1,134 @@
+{
+  "accepted_claim_ids": [
+    "model:70154e8b728d68cda716031680dd3eb3506807a3c0d06b2e9dcfb2aada819b2c",
+    "model:27efca702a4d0b34294165e0d7f011e02bc721dbff668b9995af3fc344d6074d",
+    "model:aea8299c298cb2fab3063078d3acaac4f5efdecffd7a58cab14a03a347dad989",
+    "model:6c7a8a706cfc6ccf61e5f6231cd8d839deabf1a47d96722f39802ede3c9c304e",
+    "model:f9874b8328539137f08517a5669926ff346a7a2a2d68811dc1ef827ce17412b9",
+    "model:0ccffaa097ffd10aa392a9699f202e2b0aebe7069235863c0183e2d9c314931b"
+  ],
+  "available_at": "2026-12-10T07:01:49Z",
+  "bound_packet_sha256": "65eba1feb8c6f6f9707789e0cbf6533baf9fdffa57ac872e10b8bc6badcd3651",
+  "candidate_claim_bindings": {
+    "cand:05286a3b8c516361": "model:9ca2565912009b4cc0eac1d0afcc98e548a69acf59d4473bfab78cfc2534dd0e",
+    "cand:18a3cbe1c1b7c2bb": "model:27efca702a4d0b34294165e0d7f011e02bc721dbff668b9995af3fc344d6074d",
+    "cand:2296e34c64955ee1": "model:70154e8b728d68cda716031680dd3eb3506807a3c0d06b2e9dcfb2aada819b2c",
+    "cand:25e9341a2c7fde70": "model:6c332e7cf6ff2a4179d2a5f01e65fcc68a382269db357279ceead8222f04505a",
+    "cand:2b2ab9e29715bd03": "model:f9874b8328539137f08517a5669926ff346a7a2a2d68811dc1ef827ce17412b9",
+    "cand:4bf8b0b55c6dca4b": "model:34ad049e4c10a9d199c18da2a50203cfce3ef5931cfb4cd4a2aca6242e1d8257",
+    "cand:a428a7d0af9c7629": "model:aea8299c298cb2fab3063078d3acaac4f5efdecffd7a58cab14a03a347dad989",
+    "cand:d964147e2e257626": "model:0ccffaa097ffd10aa392a9699f202e2b0aebe7069235863c0183e2d9c314931b",
+    "cand:de2008dafcecb9a1": "model:6c7a8a706cfc6ccf61e5f6231cd8d839deabf1a47d96722f39802ede3c9c304e"
+  },
+  "content_sha256": "798e0c983f28c641fd0b3f2a7b6faa0eba0daaaf247102e7c9a016986b919076",
+  "coverage": {
+    "catalogue_club_count": 21,
+    "coverage_gaps": [],
+    "searched_club_count": 21,
+    "watchlist_player_count": 302
+  },
+  "decision_trace": [
+    {
+      "alternatives_rejected": [
+        "Gakpo available recovery from Porto substitute appearance (supersession failure risk)",
+        "Semenyo available recovery re-emit",
+        "SAFC E.Le F\u00e9e claim without dated ISO published_at"
+      ],
+      "boundary_id": "lane_a_candidate_selection",
+      "confidence": 0.86,
+      "conflicting_claim_ids": [],
+      "decision": "emit_ten_candidates_focus_palace_liverpool_brighton_arsenal_pl_hub",
+      "falsifiers": [
+        "Mitchell cleared and starts vs Man Utd",
+        "Official SAFC note returns E.Le F\u00e9e before GW15 deadline",
+        "Gakpo starts vs Leeds with host-admitted recovery chain",
+        "Haaland rested vs Chelsea after Barcelona"
+      ],
+      "rationale": "Within the 72h ISO gate, CPFC confirms Mitchell still out and Tomiyasu available for selection; Brighton keeps Dunk unavailable vs Monaco; Arsenal preview reiterates Zubimendi not match-fit for Madrid; Liverpool start Wirtz and keep Gravenberch out; PL hub refreshes Jo\u00e3o Pedro / E.Le F\u00e9e / Xhaka / Callum Wilson absences. Gakpo 73\u2032 Porto sub is noted but available recovery is not emitted because unresolved absence/doubt claims would fail host supersession. Semenyo recovery still withheld.",
+      "supporting_claim_ids": [
+        "model:aea8299c298cb2fab3063078d3acaac4f5efdecffd7a58cab14a03a347dad989",
+        "model:6c7a8a706cfc6ccf61e5f6231cd8d839deabf1a47d96722f39802ede3c9c304e",
+        "model:0ccffaa097ffd10aa392a9699f202e2b0aebe7069235863c0183e2d9c314931b",
+        "model:27efca702a4d0b34294165e0d7f011e02bc721dbff668b9995af3fc344d6074d",
+        "cand:45d42b0349038e1e",
+        "model:f9874b8328539137f08517a5669926ff346a7a2a2d68811dc1ef827ce17412b9",
+        "model:6c332e7cf6ff2a4179d2a5f01e65fcc68a382269db357279ceead8222f04505a",
+        "model:9ca2565912009b4cc0eac1d0afcc98e548a69acf59d4473bfab78cfc2534dd0e",
+        "model:34ad049e4c10a9d199c18da2a50203cfce3ef5931cfb4cd4a2aca6242e1d8257",
+        "model:70154e8b728d68cda716031680dd3eb3506807a3c0d06b2e9dcfb2aada819b2c"
+      ]
+    }
+  ],
+  "discovery_binding_verified": true,
+  "discovery_sha256": "b4889bb306fe586f2f6e44c1a5e92e5b7f0c50b9635b74e07e01bbc9864b221e",
+  "duplicate_claim_ids": [
+    "model:9ca2565912009b4cc0eac1d0afcc98e548a69acf59d4473bfab78cfc2534dd0e",
+    "model:6c332e7cf6ff2a4179d2a5f01e65fcc68a382269db357279ceead8222f04505a",
+    "model:34ad049e4c10a9d199c18da2a50203cfce3ef5931cfb4cd4a2aca6242e1d8257"
+  ],
+  "fetched_documents": [
+    {
+      "source_hash_sha256": "996e55ae1549ceb2e8321d62c65a93d3f3d46611dc3e82dda5ec5cbf6030257a",
+      "source_url": "https://www.arsenal.com/news/preview-arsenal-v-real-madrid-apfXu4E5BWgB"
+    },
+    {
+      "source_hash_sha256": "9fc9c3bd737eddf6602369da9c7a7b8f585e14975b99def213abc0b83f95c722",
+      "source_url": "https://www.brightonandhovealbion.com/media-article/every-word-from-fabian-hurzelers-pre-monaco-press-conference"
+    },
+    {
+      "source_hash_sha256": "c91cb367691a408b5d776a8bae1be1a9c7c1ced71f00512238253859c41ab77b",
+      "source_url": "https://www.cpfc.co.uk/news/first-team/team-news-thomas-frank-ahead-of-jagiellonia/"
+    },
+    {
+      "source_hash_sha256": "db07899a4d853b8f9060e68bfefd89e5123c71695998b925a93d41294164e0dd",
+      "source_url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-fc-porto"
+    },
+    {
+      "source_hash_sha256": "a8552489d0dad8b71982ebf4fffc4ab69dadb4d51b5d74c091ab8e2f577e3185",
+      "source_url": "https://www.premierleague.com/en/news/4450606/latest-premier-league-player-injuries-club-by-club-news/"
+    }
+  ],
+  "model": {
+    "display_name": "Composer 2.5",
+    "id": "composer-2.5"
+  },
+  "model_run_sha256": "5d6f32d2175daf175f3eb7686893a5466c4f44e65617c0cdf0921415bdb15137",
+  "observed_at": "2026-12-10T07:01:49Z",
+  "prior_ledger_sha256": "8009493319d75e421de24dee775f648f7597230f6073630de49b9c8488daf91d",
+  "prompt": {
+    "path": "prompts/daily-news-research/v1.md",
+    "sha256": "aa16a74c772ee86f38f4b4224a62f1bcf63c5048169584e409d8cb4b85c4a380",
+    "version": "v1"
+  },
+  "prompt_sha256_verified": "aa16a74c772ee86f38f4b4224a62f1bcf63c5048169584e409d8cb4b85c4a380",
+  "rejected_claims": [
+    {
+      "candidate_claim_id": "cand:45d42b0349038e1e",
+      "claim_text": "Liverpool team news: Ryan Gravenberch remains unavailable for Porto with an ongoing heel problem and was not able to train.",
+      "club_id": "liverpool",
+      "player_uid": "player:2026-27:371",
+      "reasons": [
+        "ephemeral source fetch failed for https://www.liverpoolfc.com/news/liverpool-v-fc-porto-team-news-champions-league: The read operation timed out"
+      ],
+      "source_url": "https://www.liverpoolfc.com/news/liverpool-v-fc-porto-team-news-champions-league",
+      "why_relevant": "Liverpool midfield absentee continues; do not chase into GW15 Leeds."
+    }
+  ],
+  "resulting_ledger_sha256": "a95e304d47185162421648dbe1e532eccabd2674c3563611dc38c1ac3bf0163b",
+  "run_id": "composer-2.5:2026-12-10T07:01:49Z",
+  "schema_version": "model-evidence-ingest-audit-v1",
+  "signal_checks": {
+    "acceptance_rate": 0.6,
+    "accepted_count": 6,
+    "candidate_count": 10,
+    "decision_trace_count": 1,
+    "decision_trace_linked_count": 1,
+    "duplicate_count": 3,
+    "rejected_count": 1,
+    "review_flags": [
+      "model_candidates_rejected"
+    ]
+  },
+  "source_policy": "model_assisted_ephemeral_citation",
+  "status": "degraded"
+}

@@ -1,0 +1,134 @@
+{
+  "accepted_claim_ids": [
+    "model:85bc4bd903813fb833bdcb4d201f9ce2503bf7f3db238b2f0503c5adf2548822",
+    "model:6cde6f7e407cf2e3a31a52ed2d85a0070250d0837e140b750b45566cb718042e",
+    "model:3e032247434500921de972a40914d3b14c7674a0767d2a7b82042c1a60ebd14a",
+    "model:a39e5a8a1d1c91dbef495034342b7356d15d97a2f25b8413c7abd5f4da9a8316",
+    "model:e0cc68ab3ab34467c6d57237e87c4ca431bcc596323ebdb801979b63d6ee4ef7",
+    "model:03b66554e79c1ea413c5abc8637d870a72f9fb4b609d2a6bf6d3375fafea94ad",
+    "model:43a59ee0e00dc2bc736756481bc62beedb8965429d156b01c3e9f62eaebf17f4",
+    "model:89ea6bf686a81ec9830f5b8f47d44ccc4a37e8c4e45c1faa1960c50cbcf2c778",
+    "model:9ca2565912009b4cc0eac1d0afcc98e548a69acf59d4473bfab78cfc2534dd0e",
+    "model:6c332e7cf6ff2a4179d2a5f01e65fcc68a382269db357279ceead8222f04505a",
+    "model:ed71be02988809b09ab4d332fac55ae741daa4caf88511936c1529196d22b4cd",
+    "model:34ad049e4c10a9d199c18da2a50203cfce3ef5931cfb4cd4a2aca6242e1d8257"
+  ],
+  "available_at": "2026-12-09T07:05:00Z",
+  "bound_packet_sha256": "65eba1feb8c6f6f9707789e0cbf6533baf9fdffa57ac872e10b8bc6badcd3651",
+  "candidate_claim_bindings": {
+    "cand:2026-12-09:alysson-available-bench": "model:a39e5a8a1d1c91dbef495034342b7356d15d97a2f25b8413c7abd5f4da9a8316",
+    "cand:2026-12-09:bogle-available-started-verdict": "model:85bc4bd903813fb833bdcb4d201f9ce2503bf7f3db238b2f0503c5adf2548822",
+    "cand:2026-12-09:elefee-unavailable-pl": "model:9ca2565912009b4cc0eac1d0afcc98e548a69acf59d4473bfab78cfc2534dd0e",
+    "cand:2026-12-09:gakpo-doubtful-training": "model:43a59ee0e00dc2bc736756481bc62beedb8965429d156b01c3e9f62eaebf17f4",
+    "cand:2026-12-09:gravenberch-unavailable": "model:89ea6bf686a81ec9830f5b8f47d44ccc4a37e8c4e45c1faa1960c50cbcf2c778",
+    "cand:2026-12-09:haaland-available-started": "model:3e032247434500921de972a40914d3b14c7674a0767d2a7b82042c1a60ebd14a",
+    "cand:2026-12-09:joaopedro-unavailable-pl": "model:6c332e7cf6ff2a4179d2a5f01e65fcc68a382269db357279ceead8222f04505a",
+    "cand:2026-12-09:mcginn-available-started": "model:e0cc68ab3ab34467c6d57237e87c4ca431bcc596323ebdb801979b63d6ee4ef7",
+    "cand:2026-12-09:mitchell-unavailable-pl": "model:ed71be02988809b09ab4d332fac55ae741daa4caf88511936c1529196d22b4cd",
+    "cand:2026-12-09:wanbissaka-available-bench": "model:03b66554e79c1ea413c5abc8637d870a72f9fb4b609d2a6bf6d3375fafea94ad",
+    "cand:2026-12-09:xhaka-unavailable-pl": "model:34ad049e4c10a9d199c18da2a50203cfce3ef5931cfb4cd4a2aca6242e1d8257",
+    "cand:2026-12-09:zubimendi-doubtful-training": "model:6cde6f7e407cf2e3a31a52ed2d85a0070250d0837e140b750b45566cb718042e"
+  },
+  "content_sha256": "9890cc261c783bf568987684d8f47b33f8bee0b792aeaa94c29db18568e04b42",
+  "coverage": {
+    "catalogue_club_count": 21,
+    "coverage_gaps": [],
+    "searched_club_count": 21,
+    "watchlist_player_count": 305
+  },
+  "decision_trace": [
+    {
+      "alternatives_rejected": [
+        "semenyo_available_started_match_again",
+        "gakpo_available_from_training_quote",
+        "zubimendi_available_from_partial_training",
+        "mitchell_unavailable_from_outdated_cpfc_pages_outside_72h",
+        "elefee_from_safc_without_published_at"
+      ],
+      "boundary_id": "lane_a_candidate_selection",
+      "confidence": 0.84,
+      "conflicting_claim_ids": [],
+      "decision": "emit_twelve_candidates_focus_liverpool_city_villa_arsenal_pl_hub",
+      "falsifiers": [
+        "Gakpo named in Liverpool XI for Leeds",
+        "Mitchell cleared and starts vs Man Utd",
+        "Official SAFC note returns E.Le F\u00e9e before GW15 deadline",
+        "Haaland rested vs Chelsea after Barcelona",
+        "Semenyo locked starter with host-admitted recovery chain"
+      ],
+      "rationale": "Within the 72h ISO gate, Liverpool softens Gakpo to training-progress doubtful while Gravenberch stays out; City start Haaland vs Barcelona with Semenyo/Cherki on the bench (no Semenyo recovery candidate after repeated host rejects); Villa start McGinn and list Wan-Bissaka/Alysson among PSG substitutes; Arteta confirms Zubimendi still not match-fit despite partial training; PL hub refreshes Mitchell/Jo\u00e3o Pedro/E.Le F\u00e9e/Xhaka absences; Leeds verdict reinforces Bogle return. SAFC/CPFC/Chelsea club pages remain empty or outside the gate for dated ISO claims.",
+      "supporting_claim_ids": [
+        "model:6cde6f7e407cf2e3a31a52ed2d85a0070250d0837e140b750b45566cb718042e",
+        "model:43a59ee0e00dc2bc736756481bc62beedb8965429d156b01c3e9f62eaebf17f4",
+        "model:89ea6bf686a81ec9830f5b8f47d44ccc4a37e8c4e45c1faa1960c50cbcf2c778",
+        "model:3e032247434500921de972a40914d3b14c7674a0767d2a7b82042c1a60ebd14a",
+        "model:e0cc68ab3ab34467c6d57237e87c4ca431bcc596323ebdb801979b63d6ee4ef7",
+        "model:03b66554e79c1ea413c5abc8637d870a72f9fb4b609d2a6bf6d3375fafea94ad",
+        "model:a39e5a8a1d1c91dbef495034342b7356d15d97a2f25b8413c7abd5f4da9a8316",
+        "model:ed71be02988809b09ab4d332fac55ae741daa4caf88511936c1529196d22b4cd",
+        "model:6c332e7cf6ff2a4179d2a5f01e65fcc68a382269db357279ceead8222f04505a",
+        "model:9ca2565912009b4cc0eac1d0afcc98e548a69acf59d4473bfab78cfc2534dd0e",
+        "model:34ad049e4c10a9d199c18da2a50203cfce3ef5931cfb4cd4a2aca6242e1d8257",
+        "model:85bc4bd903813fb833bdcb4d201f9ce2503bf7f3db238b2f0503c5adf2548822"
+      ]
+    }
+  ],
+  "discovery_binding_verified": true,
+  "discovery_sha256": "cff3761355d692732fb8a14a4cdbd9ab8604ccb630eb478a52bd9b67cf889197",
+  "duplicate_claim_ids": [],
+  "fetched_documents": [
+    {
+      "source_hash_sha256": "60fbc350891c1fe58256f4535cea3b37082625d09961bec58789cf08b654f0a4",
+      "source_url": "https://www.arsenal.com/news/every-word-from-artetas-pre-real-madrid-presser-aTswt2f9vhKT"
+    },
+    {
+      "source_hash_sha256": "5fd0da971fe98b17c42629c7e192c99ec8c8f8d9a9a5d30a0ba6c4ebad6a005d",
+      "source_url": "https://www.avfc.co.uk/news/2026/december/08/news-starting-xi-to-face-paris-saint-germain/"
+    },
+    {
+      "source_hash_sha256": "15231c1b9a7268766676ac46945f91fda3e375733da056be6663066175902b55",
+      "source_url": "https://www.leedsunited.com/en/news/christmas-shopping-a-tug-of-war-and-turboman-graham-smyths-ipswich-town-verdict"
+    },
+    {
+      "source_hash_sha256": "eb30b36951474d4f0230f4492bf91f95a0165bb1f226e98b0f35d1a88d112f66",
+      "source_url": "https://www.liverpoolfc.com/news/liverpool-v-fc-porto-team-news-champions-league"
+    },
+    {
+      "source_hash_sha256": "a0e2b27459d9c505f5ca05ec7cc23c17f1b9be75f951abb1f917c212909abc72",
+      "source_url": "https://www.mancity.com/news/mens/barcelona-champions-league-team-news-tactics-63932350"
+    },
+    {
+      "source_hash_sha256": "a8552489d0dad8b71982ebf4fffc4ab69dadb4d51b5d74c091ab8e2f577e3185",
+      "source_url": "https://www.premierleague.com/en/news/4450606/latest-premier-league-player-injuries-club-by-club-news/"
+    }
+  ],
+  "model": {
+    "display_name": "Composer 2.5",
+    "id": "composer-2.5"
+  },
+  "model_run_sha256": "85f1e4e74b5fb0cb2b5454d478ef4f03aef22e5a17f83465cdb4fb8e22c7625a",
+  "observed_at": "2026-12-09T07:05:00Z",
+  "prior_ledger_sha256": "eb4e582d0e74747b0513c319efa271270c32451adb3e536838f41946e365b541",
+  "prompt": {
+    "path": "prompts/daily-news-research/v1.md",
+    "sha256": "aa16a74c772ee86f38f4b4224a62f1bcf63c5048169584e409d8cb4b85c4a380",
+    "version": "v1"
+  },
+  "prompt_sha256_verified": "aa16a74c772ee86f38f4b4224a62f1bcf63c5048169584e409d8cb4b85c4a380",
+  "rejected_claims": [],
+  "resulting_ledger_sha256": "8009493319d75e421de24dee775f648f7597230f6073630de49b9c8488daf91d",
+  "run_id": "composer-2.5:2026-12-09T07:05:00Z",
+  "schema_version": "model-evidence-ingest-audit-v1",
+  "signal_checks": {
+    "acceptance_rate": 1.0,
+    "accepted_count": 12,
+    "candidate_count": 12,
+    "decision_trace_count": 1,
+    "decision_trace_linked_count": 1,
+    "duplicate_count": 0,
+    "rejected_count": 0,
+    "review_flags": []
+  },
+  "source_policy": "model_assisted_ephemeral_citation",
+  "status": "complete"
+}
