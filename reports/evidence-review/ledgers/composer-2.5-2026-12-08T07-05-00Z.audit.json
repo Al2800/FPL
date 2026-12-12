@@ -1,0 +1,144 @@
+{
+  "accepted_claim_ids": [
+    "model:fde3400cbacea7aa2e7cc09ed0e738dea48de785be19a70cd155e450cc67e318",
+    "model:12f451911a0ad3f8123286cecd0f07b780b7546f094524388214b48fea909df8",
+    "model:41ad85173251effa09189d59706558a71b87415a919ad60d9ceb375739a96700",
+    "model:de27c85a81daadfe04d9467ade5ae9f91b8eed49c454588bf5890f58055de385",
+    "model:a925dfc503c4db935fef9bde3c20c2f21144bb053b363b65a5f62091452b33a3",
+    "model:696ce9fb3d6629f111c8e25ed53fd4444303b3baf97ea2a3f7d75c27a9d18ea8",
+    "model:0d575401a8a6fe6ad0b168864deb90e41891b1463a9bb12c31b6e5445be00ac9",
+    "model:66b99779ba31bf15a3c8084b7992db5cb2c535982a5e87fa1a85c33ed5f6df70"
+  ],
+  "available_at": "2026-12-08T07:05:00Z",
+  "bound_packet_sha256": "65eba1feb8c6f6f9707789e0cbf6533baf9fdffa57ac872e10b8bc6badcd3651",
+  "candidate_claim_bindings": {
+    "cand:2026-12-08:bogle-available-started": "model:12f451911a0ad3f8123286cecd0f07b780b7546f094524388214b48fea909df8",
+    "cand:2026-12-08:gakpo-unavailable": "model:a925dfc503c4db935fef9bde3c20c2f21144bb053b363b65a5f62091452b33a3",
+    "cand:2026-12-08:gravenberch-unavailable": "model:696ce9fb3d6629f111c8e25ed53fd4444303b3baf97ea2a3f7d75c27a9d18ea8",
+    "cand:2026-12-08:mitchell-unavailable": "model:41ad85173251effa09189d59706558a71b87415a919ad60d9ceb375739a96700",
+    "cand:2026-12-08:rice-available-started": "model:66b99779ba31bf15a3c8084b7992db5cb2c535982a5e87fa1a85c33ed5f6df70",
+    "cand:2026-12-08:semenyo-available-started": "model:6e7a1fa5aefefc35b238701dd36af34b672ab348dc462f92f184969a43a3571b",
+    "cand:2026-12-08:thiago-available-started": "model:0d575401a8a6fe6ad0b168864deb90e41891b1463a9bb12c31b6e5445be00ac9",
+    "cand:2026-12-08:wan-bissaka-available": "model:de27c85a81daadfe04d9467ade5ae9f91b8eed49c454588bf5890f58055de385",
+    "cand:2026-12-08:zubimendi-unavailable": "model:fde3400cbacea7aa2e7cc09ed0e738dea48de785be19a70cd155e450cc67e318"
+  },
+  "content_sha256": "c39e0fbaf2b57b490551245c06759aa4db5585942fd621a2ba40cf903005165a",
+  "coverage": {
+    "catalogue_club_count": 21,
+    "coverage_gaps": [],
+    "searched_club_count": 21,
+    "watchlist_player_count": 298
+  },
+  "decision_trace": [
+    {
+      "alternatives_rejected": [
+        "Invent SAFC published_at for E.Le F\u00e9e",
+        "Emit Jo\u00e3o Pedro refresh from Dec 4 Chelsea presser outside 72h gate",
+        "Chase Semenyo into advisory XV solely from matchday return without host admission",
+        "Treat Everton Fulham XI cookie page as claim-ready without readable body"
+      ],
+      "boundary_id": "lane_a_candidate_selection",
+      "confidence": 0.86,
+      "conflicting_claim_ids": [],
+      "decision": "emit_nine_candidates_city_leeds_palace_liverpool_arsenal_villa_brentford",
+      "falsifiers": [
+        "Semenyo flagged injured again before GW15",
+        "Mitchell returns and starts vs Man Utd",
+        "Official page clears Jo\u00e3o Pedro before GW15 deadline",
+        "Gakpo or Gravenberch named in Liverpool XI for Leeds"
+      ],
+      "rationale": "Within the 72h ISO gate, City start Semenyo after knee rehab, Leeds start Bogle after suspension, Palace confirm Mitchell still absent, Liverpool injury list refreshes Gakpo/Gravenberch, Arsenal start Rice and preview Zubimendi out, Villa list Wan-Bissaka fit among subs, and Brentford start Thiago from suspension. Chelsea Jo\u00e3o Pedro pages inside the gate lack a dated official confirm; SAFC remains empty for E.Le F\u00e9e.",
+      "supporting_claim_ids": [
+        "model:6e7a1fa5aefefc35b238701dd36af34b672ab348dc462f92f184969a43a3571b",
+        "model:12f451911a0ad3f8123286cecd0f07b780b7546f094524388214b48fea909df8",
+        "model:41ad85173251effa09189d59706558a71b87415a919ad60d9ceb375739a96700",
+        "model:a925dfc503c4db935fef9bde3c20c2f21144bb053b363b65a5f62091452b33a3",
+        "model:696ce9fb3d6629f111c8e25ed53fd4444303b3baf97ea2a3f7d75c27a9d18ea8",
+        "model:66b99779ba31bf15a3c8084b7992db5cb2c535982a5e87fa1a85c33ed5f6df70",
+        "model:fde3400cbacea7aa2e7cc09ed0e738dea48de785be19a70cd155e450cc67e318",
+        "model:de27c85a81daadfe04d9467ade5ae9f91b8eed49c454588bf5890f58055de385",
+        "model:0d575401a8a6fe6ad0b168864deb90e41891b1463a9bb12c31b6e5445be00ac9"
+      ]
+    }
+  ],
+  "discovery_binding_verified": true,
+  "discovery_sha256": "4e5e5193ccc2ca03eea2a1923e41ad5cd6f4c476c0089f3642dc9d8a8c8164f8",
+  "duplicate_claim_ids": [],
+  "fetched_documents": [
+    {
+      "source_hash_sha256": "86e0efdf8bfd137c155881c85f28cf0f31b06551626a355fd79b7fba993e55f2",
+      "source_url": "https://www.arsenal.com/news/preview-tottenham-hotspur-v-arsenal-acqRx8o7Zy6O"
+    },
+    {
+      "source_hash_sha256": "ffe393b5fa48243e713ad52878028e4f6b84a45491842ab2be2be612d60ba47e",
+      "source_url": "https://www.arsenal.com/news/team-news-rice-havertz-and-eze-start-the-derby-a26SR1O39zJQ"
+    },
+    {
+      "source_hash_sha256": "d66e5da782288376bce9101d320fdfaeab306d85601606d885d72bdb3861a409",
+      "source_url": "https://www.avfc.co.uk/news/2026/december/05/prematch-aston-villa-v-crystal-palace-team-news/"
+    },
+    {
+      "source_hash_sha256": "62d8f807a07cc3f60510d659e71e9717cfef746db7a81127cca044abcfa4b621",
+      "source_url": "https://www.brentfordfc.com/en/news/first-team-confirmed-team-news-brentford-v-manchester-city-05-12-2026-igor-thiago"
+    },
+    {
+      "source_hash_sha256": "acfe3f2c65b4009c9e92c5a8a45c0901def95867862ebbe922ccd55c6e073b3a",
+      "source_url": "https://www.cpfc.co.uk/news/first-team/team-news-frank-awards-first-premier-league-start-at-villa-park/"
+    },
+    {
+      "source_hash_sha256": "b259a06ffaabde245f48a82eeab715321ae1798e764827c2302ddcba9e1ab353",
+      "source_url": "https://www.leedsunited.com/en/news/daniel-farke-makes-two-changes-for-ipswich-clash"
+    },
+    {
+      "source_hash_sha256": "b9b0d307d7a46f9934440b70033575c87afe2531ebe451f6e5519ad04ec6aacf",
+      "source_url": "https://www.liverpoolfc.com/news/liverpools-injury-list-suspensions-and-availability"
+    },
+    {
+      "source_hash_sha256": "85d31c068e06839a8fae3372284830b1510075b5c12016e07868aecb690f8885",
+      "source_url": "https://www.mancity.com/news/mens/man-city-brentford-202627-team-news-63932089"
+    }
+  ],
+  "model": {
+    "display_name": "Composer 2.5",
+    "id": "composer-2.5"
+  },
+  "model_run_sha256": "0a59d627676fb6adc0006c6adeeb844f51a13d64eb42ee645bc1788a055cea8f",
+  "observed_at": "2026-12-08T07:05:00Z",
+  "prior_ledger_sha256": "0f8edca19e4a7662503b6010d771d1443aa7d5bed7a79fec84b2984bfaeea0fd",
+  "prompt": {
+    "path": "prompts/daily-news-research/v1.md",
+    "sha256": "aa16a74c772ee86f38f4b4224a62f1bcf63c5048169584e409d8cb4b85c4a380",
+    "version": "v1"
+  },
+  "prompt_sha256_verified": "aa16a74c772ee86f38f4b4224a62f1bcf63c5048169584e409d8cb4b85c4a380",
+  "rejected_claims": [
+    {
+      "candidate_claim_id": "cand:2026-12-08:semenyo-available-started",
+      "claim_text": "Manchester City team news for Brentford confirms Antoine Semenyo starts his first Premier League game since recovering from a knee injury, named in the XI alongside Haaland.",
+      "club_id": "manchester-city",
+      "player_uid": "player:2026-27:397",
+      "reasons": [
+        "recovery must supersede every unresolved absence or doubt"
+      ],
+      "source_url": "https://www.mancity.com/news/mens/man-city-brentford-202627-team-news-63932089",
+      "why_relevant": "Semenyo had an unresolved unavailable ledger tip; a started_match recovery can clear the absence chain and reopen him as a transferable City attacker."
+    }
+  ],
+  "resulting_ledger_sha256": "eb4e582d0e74747b0513c319efa271270c32451adb3e536838f41946e365b541",
+  "run_id": "composer-2.5:2026-12-08T07:05:00Z",
+  "schema_version": "model-evidence-ingest-audit-v1",
+  "signal_checks": {
+    "acceptance_rate": 0.888889,
+    "accepted_count": 8,
+    "candidate_count": 9,
+    "decision_trace_count": 1,
+    "decision_trace_linked_count": 1,
+    "duplicate_count": 0,
+    "rejected_count": 1,
+    "review_flags": [
+      "model_candidates_rejected"
+    ]
+  },
+  "source_policy": "model_assisted_ephemeral_citation",
+  "status": "degraded"
+}
