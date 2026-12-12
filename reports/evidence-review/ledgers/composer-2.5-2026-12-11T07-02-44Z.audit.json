@@ -1,0 +1,132 @@
+{
+  "accepted_claim_ids": [
+    "model:21687951e4593ab59c8a7b1c02388cd906f6df0e7133d4c1d88eacd45a88648e",
+    "model:677dd7121f62edf6913f26a898f410c1881355ea2eb893d5b79863cbad8dc765",
+    "model:a6490bc065defaf5ef6aab3484065c18b38c0f57ec061c53964db4b1afb498dd",
+    "model:c771403eac6ed774dd3ddc87487d26dd6080aaecdb8df3b781d2354a435d8d7e",
+    "model:6609c60e5e2cf1523bbbf14555b27a058e347d0469950ae6ebec12296d194f54",
+    "model:926e836f6b7cdf27b027123581b16a7de25328184c9eca782552511ae2cfed92",
+    "model:fe4e61e54cf0fd8b0d1515d7807f66a6ed8b4b615993039372922166d449c444",
+    "model:148735183060633c1a910fb5ddf1c16d1da6c6f4e7ae0bd727b928aaf44941c7",
+    "model:dc4097f7a939a12867ea2ed3e0d8c9ac95e91329c60ec629944b1b445e1f0489",
+    "model:30c8ed811bf3f48c5d2c03bf4a997212469fb375e5fda8fd1b303929b74272dc",
+    "model:c054a2e68fa5a8720677ff21f4169a52cabbd0c82aef848d58f3a55ae48ca0fa",
+    "model:f6e9545376572175f55e109c8b67d48b611b806d5033f3a4a53dc587419b0946"
+  ],
+  "available_at": "2026-12-11T07:02:44Z",
+  "bound_packet_sha256": "65eba1feb8c6f6f9707789e0cbf6533baf9fdffa57ac872e10b8bc6badcd3651",
+  "candidate_claim_bindings": {
+    "cand:0dce015199c18b47": "model:fe4e61e54cf0fd8b0d1515d7807f66a6ed8b4b615993039372922166d449c444",
+    "cand:0f681045c74f362c": "model:a6490bc065defaf5ef6aab3484065c18b38c0f57ec061c53964db4b1afb498dd",
+    "cand:485dfb7c02cd84dc": "model:148735183060633c1a910fb5ddf1c16d1da6c6f4e7ae0bd727b928aaf44941c7",
+    "cand:577c9ec9862a3a6d": "model:dc4097f7a939a12867ea2ed3e0d8c9ac95e91329c60ec629944b1b445e1f0489",
+    "cand:5bf8af84738611d3": "model:30c8ed811bf3f48c5d2c03bf4a997212469fb375e5fda8fd1b303929b74272dc",
+    "cand:70f88f5c61b67b60": "model:21687951e4593ab59c8a7b1c02388cd906f6df0e7133d4c1d88eacd45a88648e",
+    "cand:75617999f5350bb2": "model:c054a2e68fa5a8720677ff21f4169a52cabbd0c82aef848d58f3a55ae48ca0fa",
+    "cand:8776f5faf31e6fe1": "model:6609c60e5e2cf1523bbbf14555b27a058e347d0469950ae6ebec12296d194f54",
+    "cand:a9759605e4cf9e73": "model:677dd7121f62edf6913f26a898f410c1881355ea2eb893d5b79863cbad8dc765",
+    "cand:bd3fb7549050d6b2": "model:f6e9545376572175f55e109c8b67d48b611b806d5033f3a4a53dc587419b0946",
+    "cand:ca54acbfa315b79c": "model:c771403eac6ed774dd3ddc87487d26dd6080aaecdb8df3b781d2354a435d8d7e",
+    "cand:df17fa3f4899aab3": "model:926e836f6b7cdf27b027123581b16a7de25328184c9eca782552511ae2cfed92"
+  },
+  "content_sha256": "d9aa7ee7b72855d48ea2b72c5cf186f0c68cf1b17dfb171b99c3a5dd05e872d2",
+  "coverage": {
+    "catalogue_club_count": 21,
+    "coverage_gaps": [],
+    "searched_club_count": 21,
+    "watchlist_player_count": 241
+  },
+  "decision_trace": [
+    {
+      "alternatives_rejected": [
+        "emit Gakpo available from Porto 73' sub without superseding unresolved negatives",
+        "re-emit Semenyo available while prior recovery chain remains unresolved",
+        "invent SAFC E.Le F\u00e9e ISO timestamps from cookie-walled pages",
+        "force Forest/SAFC claims without readable official body text"
+      ],
+      "boundary_id": "lane_a_candidate_selection",
+      "confidence": 0.86,
+      "conflicting_claim_ids": [],
+      "decision": "emit_twelve_candidates_focus_palace_spurs_pl_hub_liverpool_brighton_arsenal",
+      "falsifiers": [
+        "Mitchell cleared and starts vs Man Utd before GW15 deadline",
+        "Official SAFC note returns E.Le F\u00e9e before GW15 deadline",
+        "Gakpo starts vs Leeds with host-admitted recovery chain",
+        "Haaland rested vs Chelsea after Barcelona"
+      ],
+      "rationale": "Within the 72h ISO gate, CPFC confirms Mitchell still not travelling and Tomiyasu starts vs Jagiellonia; Spurs declare Tel available for Hull; Brighton keeps Dunk unavailable vs Monaco; Liverpool injury-update keeps Gravenberch out; Arsenal presser keeps Zubimendi not match-fit; PL hub (10 Dec 17:00 GMT) refreshes Wilson/Jo\u00e3o Pedro/E.Le F\u00e9e/Xhaka/S\u00e1vio and newly lists N\u00f8rgaard Achilles. Gakpo Porto minutes and Semenyo recovery still withheld pending clean supersession chains.",
+      "supporting_claim_ids": [
+        "model:926e836f6b7cdf27b027123581b16a7de25328184c9eca782552511ae2cfed92",
+        "model:6609c60e5e2cf1523bbbf14555b27a058e347d0469950ae6ebec12296d194f54",
+        "model:c771403eac6ed774dd3ddc87487d26dd6080aaecdb8df3b781d2354a435d8d7e",
+        "model:a6490bc065defaf5ef6aab3484065c18b38c0f57ec061c53964db4b1afb498dd",
+        "model:21687951e4593ab59c8a7b1c02388cd906f6df0e7133d4c1d88eacd45a88648e",
+        "model:677dd7121f62edf6913f26a898f410c1881355ea2eb893d5b79863cbad8dc765",
+        "model:f6e9545376572175f55e109c8b67d48b611b806d5033f3a4a53dc587419b0946",
+        "model:148735183060633c1a910fb5ddf1c16d1da6c6f4e7ae0bd727b928aaf44941c7",
+        "model:c054a2e68fa5a8720677ff21f4169a52cabbd0c82aef848d58f3a55ae48ca0fa",
+        "model:30c8ed811bf3f48c5d2c03bf4a997212469fb375e5fda8fd1b303929b74272dc",
+        "model:dc4097f7a939a12867ea2ed3e0d8c9ac95e91329c60ec629944b1b445e1f0489",
+        "model:fe4e61e54cf0fd8b0d1515d7807f66a6ed8b4b615993039372922166d449c444"
+      ]
+    }
+  ],
+  "discovery_binding_verified": true,
+  "discovery_sha256": "314fc40d4026801aefc5ee100ba1cbe212c7bef1b4908baafd4388ff871f0d80",
+  "duplicate_claim_ids": [],
+  "fetched_documents": [
+    {
+      "source_hash_sha256": "79bc10f1e892162dd2c1a938dd7f72db0b025c6584d52ae5126fe12be08bc379",
+      "source_url": "https://www.arsenal.com/news/every-word-from-artetas-pre-real-madrid-presser-aTswt2f9vhKT"
+    },
+    {
+      "source_hash_sha256": "d1756477b14c5c6ad0495fb8575414e623ba6ba48bcef57933a3fe0d0cd6ef76",
+      "source_url": "https://www.brightonandhovealbion.com/media-article/every-word-from-fabian-hurzelers-pre-monaco-press-conference"
+    },
+    {
+      "source_hash_sha256": "e841009c1baee6b22d6de8557ea1aae1dc6018ebd39a9de4c299c3e3362b6527",
+      "source_url": "https://www.cpfc.co.uk/news/first-team/team-news-frank-makes-changes-as-palace-return-to-european-action-jagiellonia/"
+    },
+    {
+      "source_hash_sha256": "8a5d7880a595c33b1759654c5921c5385b5e8e8c53ff776a93f9b8c3dc08c9ab",
+      "source_url": "https://www.liverpoolfc.com/news/injury-update-cody-gakpo-ryan-gravenberch-fc-porto"
+    },
+    {
+      "source_hash_sha256": "e262e02abc8c208ccc4c539226fa72bbee770c958046b3b6845405e897025073",
+      "source_url": "https://www.premierleague.com/en/news/4450606/latest-premier-league-player-injuries-club-by-club-news/"
+    },
+    {
+      "source_hash_sha256": "2c0fd5820abd0baa6fe663781cafc22ff89d307f83dfe28e103fe50f7effdaa8",
+      "source_url": "https://www.tottenhamhotspur.com/news/1270778/team-news-tel-back-in-the-frame-latest-on-odobert-and-xavi"
+    }
+  ],
+  "model": {
+    "display_name": "Composer 2.5",
+    "id": "composer-2.5"
+  },
+  "model_run_sha256": "b78f93efa215169fe5e4ed5621b21ab210e330de44d469bb1eb8dfff861e0e4d",
+  "observed_at": "2026-12-11T07:02:44Z",
+  "prior_ledger_sha256": "30443c05124bac8df270b08c1769372035b28490fdd717f078a740be5e734a97",
+  "prompt": {
+    "path": "prompts/daily-news-research/v1.md",
+    "sha256": "aa16a74c772ee86f38f4b4224a62f1bcf63c5048169584e409d8cb4b85c4a380",
+    "version": "v1"
+  },
+  "prompt_sha256_verified": "aa16a74c772ee86f38f4b4224a62f1bcf63c5048169584e409d8cb4b85c4a380",
+  "rejected_claims": [],
+  "resulting_ledger_sha256": "4747557c2470648551780021a8b6b25f1beec1d531d56679ab0a31bef46bf141",
+  "run_id": "composer-2.5:2026-12-11T07:02:44Z",
+  "schema_version": "model-evidence-ingest-audit-v1",
+  "signal_checks": {
+    "acceptance_rate": 1.0,
+    "accepted_count": 12,
+    "candidate_count": 12,
+    "decision_trace_count": 1,
+    "decision_trace_linked_count": 1,
+    "duplicate_count": 0,
+    "rejected_count": 0,
+    "review_flags": []
+  },
+  "source_policy": "model_assisted_ephemeral_citation",
+  "status": "complete"
+}
