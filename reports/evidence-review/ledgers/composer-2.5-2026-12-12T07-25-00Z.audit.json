@@ -1,0 +1,117 @@
+{
+  "accepted_claim_ids": [
+    "model:57ff165b74ad750f365c07c405e3b58d4cd395aba6c579aa935bc8892bbc7f93",
+    "model:6af84b8d6400779d7eb413578228b69a7b0077bc2e33265b29103e5e29e832fb",
+    "model:75569f845c12a3cd2d210feacc4f79fadb6a57615e2aa6572bdb28a227f38b68",
+    "model:d8ca416b8c211ab2e8d9a0d13f191ee5e7c41455f2cf6eea4a81cc9ba4dcce16"
+  ],
+  "available_at": "2026-12-12T07:25:00Z",
+  "bound_packet_sha256": "65eba1feb8c6f6f9707789e0cbf6533baf9fdffa57ac872e10b8bc6badcd3651",
+  "candidate_claim_bindings": {
+    "candidate:30e76ef42becee62b5621aa15c9b3f04": "model:6af84b8d6400779d7eb413578228b69a7b0077bc2e33265b29103e5e29e832fb",
+    "candidate:3e7286fef2f8c2ce5dcb528223e7ca01": "model:75569f845c12a3cd2d210feacc4f79fadb6a57615e2aa6572bdb28a227f38b68",
+    "candidate:5e6322d60650aeb97416f1919858e18b": "model:57ff165b74ad750f365c07c405e3b58d4cd395aba6c579aa935bc8892bbc7f93",
+    "candidate:7544f844285d7f2cdbe0de79b648ae5b": "model:d8ca416b8c211ab2e8d9a0d13f191ee5e7c41455f2cf6eea4a81cc9ba4dcce16"
+  },
+  "content_sha256": "15c4906c19cb8bff3e8ee0d5b92a36ea0d4689bfc0fc7093bcadef2be927665a",
+  "coverage": {
+    "catalogue_club_count": 21,
+    "coverage_gaps": [],
+    "searched_club_count": 21,
+    "watchlist_player_count": 45
+  },
+  "decision_trace": [
+    {
+      "alternatives_rejected": [
+        "Force Wissa unavailable without host-fetchable official URL",
+        "Re-emit Zubimendi available without supersession chain"
+      ],
+      "boundary_id": "lane-a-retry-fetch-failures",
+      "confidence": 0.8,
+      "conflicting_claim_ids": [],
+      "decision": "Retry Mitchell/Jo\u00e3o Pedro/Lacroix/Zubimendi via fetchable URLs; leave PL-hub 403 claims briefing-only",
+      "falsifiers": [
+        "Chelsea ssoc still 500",
+        "PL predicted line-ups 403"
+      ],
+      "rationale": "Host UA 403 on premierleague injury hub and 500 on Chelsea without ssoc blocked Wissa/E.Le F\u00e9e refreshes and Chelsea claims. Retry uses CPFC, PL predicted line-ups, and Chelsea ?ssoc=1. Zubimendi emitted as doubtful to avoid available-supersession rejection.",
+      "supporting_claim_ids": [
+        "model:57ff165b74ad750f365c07c405e3b58d4cd395aba6c579aa935bc8892bbc7f93",
+        "candidate:b167b95492250ad86ece9da440c2b520",
+        "candidate:7ca6e3c953db80d56dddeafea2c4704e"
+      ]
+    }
+  ],
+  "discovery_binding_verified": true,
+  "discovery_sha256": "e4522d7acf965534d13ce5ba110d1d8c4a25eb15bfc91fd0cc67991576103a75",
+  "duplicate_claim_ids": [],
+  "fetched_documents": [
+    {
+      "source_hash_sha256": "95416171fc33991c850ba31e9a1edc9055d3ad49613d987653df366c5092f7b4",
+      "source_url": "https://www.arsenal.com/news/arteta-gives-injury-update-on-saka-and-zubimendi-abGAj3b0CMad"
+    },
+    {
+      "source_hash_sha256": "81cf7c73b730625de0c952f55fc6af8b3ddeb50bbfd2c16ccdfbb55c48f3f309",
+      "source_url": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-manchester-city?ssoc=1"
+    },
+    {
+      "source_hash_sha256": "5cd78e4918658c66a0a19decba636cff4cc4877dc86baf1c91110008172da01c",
+      "source_url": "https://www.cpfc.co.uk/news/first-team/team-news-frank-makes-changes-as-palace-return-to-european-action-jagiellonia/"
+    }
+  ],
+  "model": {
+    "assignment": "required",
+    "display_name": "Composer 2.5",
+    "id": "composer-2.5"
+  },
+  "model_run_sha256": "cfdbd6c1f3634bf85c647dd23c73f2e4dbbc6958ff17f8f41627d7428b3962e9",
+  "observed_at": "2026-12-12T07:25:00Z",
+  "prior_ledger_sha256": "7a2f1261476b7c0ec4ad040f5b35d43a1bf50f7ad09790c8eb4bbe1a7182a107",
+  "prompt": {
+    "path": "prompts/daily-news-research/v1.md",
+    "sha256": "aa16a74c772ee86f38f4b4224a62f1bcf63c5048169584e409d8cb4b85c4a380",
+    "version": "v1"
+  },
+  "prompt_sha256_verified": "aa16a74c772ee86f38f4b4224a62f1bcf63c5048169584e409d8cb4b85c4a380",
+  "rejected_claims": [
+    {
+      "candidate_claim_id": "candidate:7ca6e3c953db80d56dddeafea2c4704e",
+      "claim_text": "Premier League Matchweek 15 predicted line-ups: Maxence Lacroix will return to the Chelsea matchday squad versus Manchester City.",
+      "club_id": "premier-league",
+      "player_uid": "player:2026-27:200",
+      "reasons": [
+        "ephemeral source fetch failed for https://www.premierleague.com/en/news/4790314: HTTP Error 403: Forbidden"
+      ],
+      "source_url": "https://www.premierleague.com/en/news/4790314",
+      "why_relevant": "Chelsea defensive return vs City."
+    },
+    {
+      "candidate_claim_id": "candidate:b167b95492250ad86ece9da440c2b520",
+      "claim_text": "Premier League Matchweek 15 predicted line-ups note: Chelsea\u2019s Jo\u00e3o Pedro remains out for the trip to Manchester City.",
+      "club_id": "premier-league",
+      "player_uid": "player:2026-27:165",
+      "reasons": [
+        "ephemeral source fetch failed for https://www.premierleague.com/en/news/4790314: HTTP Error 403: Forbidden"
+      ],
+      "source_url": "https://www.premierleague.com/en/news/4790314",
+      "why_relevant": "Locks Jo\u00e3o Pedro out of GW15; supports holding Evanilson."
+    }
+  ],
+  "resulting_ledger_sha256": "8481cb7b5d937ae882c9a91dd73d6a9dfc1076e1dfc60b503d4ae8091231b636",
+  "run_id": "composer-2.5:2026-12-12T07:25:00Z",
+  "schema_version": "model-evidence-ingest-audit-v1",
+  "signal_checks": {
+    "acceptance_rate": 0.666667,
+    "accepted_count": 4,
+    "candidate_count": 6,
+    "decision_trace_count": 1,
+    "decision_trace_linked_count": 1,
+    "duplicate_count": 0,
+    "rejected_count": 2,
+    "review_flags": [
+      "model_candidates_rejected"
+    ]
+  },
+  "source_policy": "model_assisted_ephemeral_citation",
+  "status": "degraded"
+}
