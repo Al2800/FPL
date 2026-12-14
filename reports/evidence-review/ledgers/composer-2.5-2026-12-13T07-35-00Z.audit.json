@@ -1,0 +1,87 @@
+{
+  "accepted_claim_ids": [
+    "model:7e4955b6ec231bccc214496590605ee4204a9ddea75fcaa2bea6911819eb997b",
+    "model:cf2eee46db25a9a56c7876d320c749744bd8dd8f6112bc2bf8e1c478c2812fe0",
+    "model:b6e0130540a2687ce3cbd23bd15b93b2fac6bbc86ceb1ca98912a920ddefe6d9"
+  ],
+  "available_at": "2026-12-13T07:40:00Z",
+  "bound_packet_sha256": "65eba1feb8c6f6f9707789e0cbf6533baf9fdffa57ac872e10b8bc6badcd3651",
+  "candidate_claim_bindings": {
+    "cand-2026-12-13-retry-mitchell-knee": "model:7e4955b6ec231bccc214496590605ee4204a9ddea75fcaa2bea6911819eb997b",
+    "cand-2026-12-13-retry-mitchell-out": "model:b6e0130540a2687ce3cbd23bd15b93b2fac6bbc86ceb1ca98912a920ddefe6d9",
+    "cand-2026-12-13-retry-tel-available": "model:cf2eee46db25a9a56c7876d320c749744bd8dd8f6112bc2bf8e1c478c2812fe0"
+  },
+  "content_sha256": "ddc7f5939c2db76bb6cccf32c4c941da2fe6aa3f37c93141d263a8574c06dee7",
+  "coverage": {
+    "catalogue_club_count": 21,
+    "coverage_gaps": [],
+    "searched_club_count": 21,
+    "watchlist_player_count": 270
+  },
+  "decision_trace": [
+    {
+      "alternatives_rejected": [
+        "leave Mitchell on briefing-only PL hub"
+      ],
+      "boundary_id": "lane-a-retry-mitchell-tel",
+      "confidence": 0.8,
+      "conflicting_claim_ids": [],
+      "decision": "Retry CPFC Mitchell and Spurs Tel with Dec 10 afternoon published_at inside 72h gate",
+      "falsifiers": [
+        "CPFC pages cookie-wall",
+        "Tel supersession failure"
+      ],
+      "rationale": "Primary discovery dropped midnight Dec 10 timestamps; Mitchell PL hub 403'd; Tel watchlist-only.",
+      "supporting_claim_ids": [
+        "model:b6e0130540a2687ce3cbd23bd15b93b2fac6bbc86ceb1ca98912a920ddefe6d9",
+        "model:cf2eee46db25a9a56c7876d320c749744bd8dd8f6112bc2bf8e1c478c2812fe0"
+      ]
+    }
+  ],
+  "discovery_binding_verified": true,
+  "discovery_sha256": "0d63df0f8d057dcf1467defeffcc83d7a1cdc5443d2251a38bbd8fb9a7db2b03",
+  "duplicate_claim_ids": [],
+  "fetched_documents": [
+    {
+      "source_hash_sha256": "d0fa5abc637c2740bedc69dbde9c540612482838148038f8bcdae45c4200983b",
+      "source_url": "https://www.cpfc.co.uk/news/first-team/team-news-frank-makes-changes-as-palace-return-to-european-action-jagiellonia/"
+    },
+    {
+      "source_hash_sha256": "a0a1d1fa26216ffa4e3184aa72f01ef04888fb581a48800c63fa0b5f0926643d",
+      "source_url": "https://www.cpfc.co.uk/news/first-team/team-news-thomas-frank-ahead-of-jagiellonia/"
+    },
+    {
+      "source_hash_sha256": "559b7d4d148c32667e649d0823275410c1a3d5b8d7e83bbf58a4b6f6a9ba14ee",
+      "source_url": "https://www.tottenhamhotspur.com/news/1270778/team-news-tel-back-in-the-frame-latest-on-odobert-and-xavi"
+    }
+  ],
+  "model": {
+    "display_name": "Composer 2.5",
+    "id": "composer-2.5"
+  },
+  "model_run_sha256": "77ddd8ad578423b2013e0708fd8dce5b8dfda7821eac2bfb106e3f7d9575118e",
+  "observed_at": "2026-12-13T07:35:00Z",
+  "prior_ledger_sha256": "f622eb98c2add81991074b982ce1e85183424e105648bdb130f166c4aa117f88",
+  "prompt": {
+    "path": "prompts/daily-news-research/v1.md",
+    "sha256": "aa16a74c772ee86f38f4b4224a62f1bcf63c5048169584e409d8cb4b85c4a380",
+    "version": "v1"
+  },
+  "prompt_sha256_verified": "aa16a74c772ee86f38f4b4224a62f1bcf63c5048169584e409d8cb4b85c4a380",
+  "rejected_claims": [],
+  "resulting_ledger_sha256": "883d6a5c145983859f42760722a6790af13ca978a9f052122e177f9d789eda6b",
+  "run_id": "composer-2.5:2026-12-13T07:35:00Z",
+  "schema_version": "model-evidence-ingest-audit-v1",
+  "signal_checks": {
+    "acceptance_rate": 1.0,
+    "accepted_count": 3,
+    "candidate_count": 3,
+    "decision_trace_count": 1,
+    "decision_trace_linked_count": 1,
+    "duplicate_count": 0,
+    "rejected_count": 0,
+    "review_flags": []
+  },
+  "source_policy": "model_assisted_ephemeral_citation",
+  "status": "complete"
+}
