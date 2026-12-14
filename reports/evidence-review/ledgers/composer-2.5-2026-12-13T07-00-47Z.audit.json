@@ -1,0 +1,221 @@
+{
+  "accepted_claim_ids": [
+    "model:0c24414a40abb131d0dd4149d3bc4b29d237b9f8d6ef1903cc24fe4336d67606",
+    "model:93767922165c384c8b33c4d405ff41a997bc8b208af69cc591ef1e3e2c03a250",
+    "model:5a31d671eedd9c46e31faa910c4cf9880f2a939903299b666cc10ef4b2e926aa",
+    "model:5968ba703dd9f51e5dc816a497b9408b29f71018e03375d8935c2edb72147720",
+    "model:b662467c346217bfb13cbcf4d8adf1109c9d20a1ab3fd8905908e1159c868b9a",
+    "model:035bc0b495d2acde3a029fe93d4ef773468ab57357d59827c32f1c248a886de1",
+    "model:c756930b7813d04a9deaa84c4527d950f1573c3ec07d42a080068a446607e4a8",
+    "model:9340339c612c8ba956ee01fd231f5e0a76668fb4eac4fd55d27b3f16a80c9a0f",
+    "model:60d7f70043f771950750af1e2f6d064088a10611dfc06e55411310d362f17160",
+    "model:a67c0e60d6af5db1e5f1a9b77c38635f1c53f33883c267c179e6f8d12c9dc6fc",
+    "model:6b16868b38d2d455395c48e6f46ed4abce436e5bcd1a697b153c8ba7f44d5384",
+    "model:c49ef1501b403411ea125a64d02cd5be162bd9494abb094a185c79b641fa342e",
+    "model:dc5cac8be16d6edc5a8c0b431de21f9abac08559602e8e76e3c1d8cf9a16dc43",
+    "model:9bbc36b69ca1c7f4ae658e52d59aa504d811896afefbd3db9acfbd074d486fbe",
+    "model:04c7c26425a6886cddffcb5769852ea84a50ba51c25cab1ba1f1b8652faadca4",
+    "model:acf71b3dc08678f389a3ff2cb6304e04cd1d3a80a06daec9ee3012fc29faf6c5"
+  ],
+  "available_at": "2026-12-13T07:05:00Z",
+  "bound_packet_sha256": "65eba1feb8c6f6f9707789e0cbf6533baf9fdffa57ac872e10b8bc6badcd3651",
+  "candidate_claim_bindings": {
+    "cand-2026-12-13-aaronson-out": "model:0c24414a40abb131d0dd4149d3bc4b29d237b9f8d6ef1903cc24fe4336d67606",
+    "cand-2026-12-13-caicedo-doubt": "model:9bbc36b69ca1c7f4ae658e52d59aa504d811896afefbd3db9acfbd074d486fbe",
+    "cand-2026-12-13-dunk-out": "model:dc5cac8be16d6edc5a8c0b431de21f9abac08559602e8e76e3c1d8cf9a16dc43",
+    "cand-2026-12-13-emegha-out": "model:04c7c26425a6886cddffcb5769852ea84a50ba51c25cab1ba1f1b8652faadca4",
+    "cand-2026-12-13-grav-out": "model:93767922165c384c8b33c4d405ff41a997bc8b208af69cc591ef1e3e2c03a250",
+    "cand-2026-12-13-jesus-doubt": "model:5a31d671eedd9c46e31faa910c4cf9880f2a939903299b666cc10ef4b2e926aa",
+    "cand-2026-12-13-joaopedro-out": "model:5968ba703dd9f51e5dc816a497b9408b29f71018e03375d8935c2edb72147720",
+    "cand-2026-12-13-king-out": "model:b662467c346217bfb13cbcf4d8adf1109c9d20a1ab3fd8905908e1159c868b9a",
+    "cand-2026-12-13-lacroix-available": "model:035bc0b495d2acde3a029fe93d4ef773468ab57357d59827c32f1c248a886de1",
+    "cand-2026-12-13-okafor-out": "model:c756930b7813d04a9deaa84c4527d950f1573c3ec07d42a080068a446607e4a8",
+    "cand-2026-12-13-onana-out": "model:9340339c612c8ba956ee01fd231f5e0a76668fb4eac4fd55d27b3f16a80c9a0f",
+    "cand-2026-12-13-saka-out": "model:60d7f70043f771950750af1e2f6d064088a10611dfc06e55411310d362f17160",
+    "cand-2026-12-13-schuster-out": "model:a67c0e60d6af5db1e5f1a9b77c38635f1c53f33883c267c179e6f8d12c9dc6fc",
+    "cand-2026-12-13-stach-doubt": "model:acf71b3dc08678f389a3ff2cb6304e04cd1d3a80a06daec9ee3012fc29faf6c5",
+    "cand-2026-12-13-virgil-doubt": "model:6b16868b38d2d455395c48e6f46ed4abce436e5bcd1a697b153c8ba7f44d5384",
+    "cand-2026-12-13-zubimendi-doubt": "model:c49ef1501b403411ea125a64d02cd5be162bd9494abb094a185c79b641fa342e"
+  },
+  "content_sha256": "7d27d37cd59c8a7b23e5a54d8b7e1ecfc669a6786bf393ec591e0f616b600632",
+  "coverage": {
+    "catalogue_club_count": 21,
+    "coverage_gaps": [],
+    "searched_club_count": 21,
+    "watchlist_player_count": 268
+  },
+  "decision_trace": [
+    {
+      "alternatives_rejected": [
+        "re-emit Semenyo available",
+        "emit Zubimendi available declared_fit",
+        "invent Wissa available from PL hub absence"
+      ],
+      "boundary_id": "lane-a-claim-selection",
+      "confidence": 0.72,
+      "conflicting_claim_ids": [],
+      "decision": "Emit Chelsea Emegha/Caicedo plus refreshes for JP/Dunk/Virgil/Leeds absences; include PL-hub Mitchell/Le Fee/Wilson knowing host UA risk",
+      "falsifiers": [
+        "host fetch 403 on PL hub",
+        "Chelsea ssoc fetch failure"
+      ],
+      "rationale": "GW15 is live; new Emegha hamstring and Stach hip are fresh; avoid Semenyo/Gakpo available re-emits; Zubimendi kept as doubtful with training recovery.",
+      "supporting_claim_ids": [
+        "model:04c7c26425a6886cddffcb5769852ea84a50ba51c25cab1ba1f1b8652faadca4",
+        "model:acf71b3dc08678f389a3ff2cb6304e04cd1d3a80a06daec9ee3012fc29faf6c5"
+      ]
+    },
+    {
+      "alternatives_rejected": [
+        "start Mitchell in reconstructed XI"
+      ],
+      "boundary_id": "player:2026-27:204:start",
+      "confidence": 0.8,
+      "conflicting_claim_ids": [],
+      "decision": "Keep Mitchell treated as unavailable pending host-admitted refresh",
+      "falsifiers": [
+        "CPFC declare Mitchell fit before GW16"
+      ],
+      "rationale": "Bootstrap still d/75% and PL hub lists him; no same-day CPFC clearance in primary discovery window.",
+      "supporting_claim_ids": [
+        "cand-2026-12-13-mitchell-plhub"
+      ]
+    }
+  ],
+  "discovery_binding_verified": true,
+  "discovery_sha256": "f0dead78badb1bedc395b7d4a6ded703e70cd27d144c1250562edf7de74436b3",
+  "duplicate_claim_ids": [],
+  "fetched_documents": [
+    {
+      "source_hash_sha256": "95416171fc33991c850ba31e9a1edc9055d3ad49613d987653df366c5092f7b4",
+      "source_url": "https://www.arsenal.com/news/arteta-gives-injury-update-on-saka-and-zubimendi-abGAj3b0CMad"
+    },
+    {
+      "source_hash_sha256": "9394fde5c20967c209a3587e7614a9338d117c6f8aa502ef7fa8068e03910f10",
+      "source_url": "https://www.avfc.co.uk/news/2026/december/11/prematch-team-news-for-coventry-clash/"
+    },
+    {
+      "source_hash_sha256": "aa6ccaf1b242a311c80524beaf248be65c3e2d470b279e8b3aec4002470c2915",
+      "source_url": "https://www.brentfordfc.com/en/news/first-team-keith-andrews-injury-update-jannik-schuster-kaye-furo-rico-henry-fulham"
+    },
+    {
+      "source_hash_sha256": "dfa7dbc040a259988f55916eea92f996eb0c7454fc0c95b92370f0fb7a8673b8",
+      "source_url": "https://www.brightonandhovealbion.com/media-article/every-word-from-fabian-hurzelers-pre-everton-press-conference"
+    },
+    {
+      "source_hash_sha256": "fc9624b66e7fe1b38b95b6b4655b180b2fc58b258c6e007aebe7bac5473f591a",
+      "source_url": "https://www.chelseafc.com/en/news/article/alonso-updates-on-emegha-and-caicedo-after-manchester-city-draw?ssoc=1"
+    },
+    {
+      "source_hash_sha256": "2cd75378832bcacb85c11860cb2c5c37a55f6d356497dedfd462d28c49bcfc07",
+      "source_url": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-manchester-city?ssoc=1"
+    },
+    {
+      "source_hash_sha256": "b4e919ebb76c67d36a3131c4f57b815a6aad1bbc16180f49264d983f0a249ac9",
+      "source_url": "https://www.fulhamfc.com/news/2026/december/11/team-news-long-term-injuries-for-king-and-sess/"
+    },
+    {
+      "source_hash_sha256": "424fba955f3bd994212cf77539a5f2fc79ff79222095849182751dcefb28f7cf",
+      "source_url": "https://www.leedsunited.com/en/news/daniel-farke-explains-anfield-wave-stach-bench-conversation-and-feelings-on-draw"
+    },
+    {
+      "source_hash_sha256": "4d3d7ecbf669857f97137924be144745308dc49b014985e6261a6f1a29d8359c",
+      "source_url": "https://www.leedsunited.com/en/news/daniel-farke-reveals-injury-update-ahead-of-liverpool-with-attackers-out-and-surgery-required"
+    },
+    {
+      "source_hash_sha256": "b5917e045e0ed2dc93c42b6310c4cca7b62fd987d2d24ba708885f675b4a613c",
+      "source_url": "https://www.liverpoolfc.com/news/liverpool-v-leeds-united-team-news-premier-league-122026"
+    },
+    {
+      "source_hash_sha256": "bdb5510a907b51403ea6c4d99196b8c8324a5cf3ff27106c19a00c34933b5c96",
+      "source_url": "https://www.nottinghamforest.co.uk/news/2026/december/11/latest-team-news--jesus-a-doubt-for-sunderland-clash/"
+    }
+  ],
+  "model": {
+    "display_name": "Composer 2.5",
+    "id": "composer-2.5"
+  },
+  "model_run_sha256": "bc289b173021de817f2d77c64b4639bb1646e22ed53131bdeb435648ee4057a8",
+  "observed_at": "2026-12-13T07:00:47Z",
+  "prior_ledger_sha256": "8481cb7b5d937ae882c9a91dd73d6a9dfc1076e1dfc60b503d4ae8091231b636",
+  "prompt": {
+    "path": "prompts/daily-news-research/v1.md",
+    "sha256": "aa16a74c772ee86f38f4b4224a62f1bcf63c5048169584e409d8cb4b85c4a380",
+    "version": "v1"
+  },
+  "prompt_sha256_verified": "aa16a74c772ee86f38f4b4224a62f1bcf63c5048169584e409d8cb4b85c4a380",
+  "rejected_claims": [
+    {
+      "candidate_claim_id": "cand-2026-12-13-ruggeri-available",
+      "claim_text": "Aston Villa say Matteo Ruggeri has returned to full training and is available for the Coventry trip after two months out; Emery will reintroduce progressively.",
+      "club_id": "aston-villa",
+      "player_uid": "player:2026-27:596",
+      "reasons": [
+        "player_not_in_declared_watchlist"
+      ],
+      "source_url": "https://www.avfc.co.uk/news/2026/december/11/prematch-team-news-for-coventry-clash/",
+      "why_relevant": "Ruggeri returns as a Villa defensive option."
+    },
+    {
+      "candidate_claim_id": "cand-2026-12-13-wilson-preview",
+      "claim_text": "Premier League matchday preview states Brentford are without Callum Wilson through injury for Fulham.",
+      "club_id": "premier-league",
+      "player_uid": "player:2026-27:108",
+      "reasons": [
+        "ephemeral source fetch failed for https://www.premierleague.com/en/news/4790691/matchday-preview-brentford: HTTP Error 403: Forbidden"
+      ],
+      "source_url": "https://www.premierleague.com/en/news/4790691/matchday-preview-brentford",
+      "why_relevant": "Confirms Callum Wilson absence into the GW15 window."
+    },
+    {
+      "candidate_claim_id": "cand-2026-12-13-lefee-plhub",
+      "claim_text": "Premier League injury table updated 21:10 GMT 12 Dec lists Enzo Le Fee among Sunderland injured players.",
+      "club_id": "premier-league",
+      "player_uid": "player:2026-27:542",
+      "reasons": [
+        "ephemeral source fetch failed for https://www.premierleague.com/en/news/4450606/latest-premier-league-player-injuries-club-by-club-news/: HTTP Error 403: Forbidden"
+      ],
+      "source_url": "https://www.premierleague.com/en/news/4450606/latest-premier-league-player-injuries-club-by-club-news/",
+      "why_relevant": "E.Le F\u00e9e remains unavailable; supports locked Alysson replacement mapping."
+    },
+    {
+      "candidate_claim_id": "cand-2026-12-13-mitchell-plhub",
+      "claim_text": "Premier League club-by-club injury table updated 21:10 GMT 12 Dec lists Tyrick Mitchell among Crystal Palace injured players.",
+      "club_id": "premier-league",
+      "player_uid": "player:2026-27:204",
+      "reasons": [
+        "ephemeral source fetch failed for https://www.premierleague.com/en/news/4450606/latest-premier-league-player-injuries-club-by-club-news/: HTTP Error 403: Forbidden"
+      ],
+      "source_url": "https://www.premierleague.com/en/news/4450606/latest-premier-league-player-injuries-club-by-club-news/",
+      "why_relevant": "Mitchell remains listed injured; keep benched in reconstructed XV until club clearance."
+    },
+    {
+      "candidate_claim_id": "cand-2026-12-13-wilson-plhub",
+      "claim_text": "Premier League injury table updated 21:10 GMT 12 Dec lists Callum Wilson among Brentford injured players.",
+      "club_id": "premier-league",
+      "player_uid": "player:2026-27:108",
+      "reasons": [
+        "ephemeral source fetch failed for https://www.premierleague.com/en/news/4450606/latest-premier-league-player-injuries-club-by-club-news/: HTTP Error 403: Forbidden"
+      ],
+      "source_url": "https://www.premierleague.com/en/news/4450606/latest-premier-league-player-injuries-club-by-club-news/",
+      "why_relevant": "Callum Wilson remains unavailable as a Brentford forward option."
+    }
+  ],
+  "resulting_ledger_sha256": "f622eb98c2add81991074b982ce1e85183424e105648bdb130f166c4aa117f88",
+  "run_id": "composer-2.5:2026-12-13T07:00:47Z",
+  "schema_version": "model-evidence-ingest-audit-v1",
+  "signal_checks": {
+    "acceptance_rate": 0.761905,
+    "accepted_count": 16,
+    "candidate_count": 21,
+    "decision_trace_count": 2,
+    "decision_trace_linked_count": 2,
+    "duplicate_count": 0,
+    "rejected_count": 5,
+    "review_flags": [
+      "model_candidates_rejected"
+    ]
+  },
+  "source_policy": "model_assisted_ephemeral_citation",
+  "status": "degraded"
+}
