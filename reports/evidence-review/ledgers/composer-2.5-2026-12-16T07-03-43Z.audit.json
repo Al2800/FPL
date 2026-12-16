@@ -1,0 +1,146 @@
+{
+  "accepted_claim_ids": [
+    "model:b97b7f86f52e5b1e581ff1b634f9559f7721d9afa530c46eee17f2db96263581",
+    "model:938dfaa293a92df130980dae0b64c576ba8d79277a7a49b5da65426ac26be603",
+    "model:e0815a8e9098b3542b0159edc362bf21567a150158c33ba1180b13f64ebec406",
+    "model:22e3211739a17515f8a288f1836fb775e2ed4a7b1bc38b3f163a00d296196ca2",
+    "model:bf71e86d3ae45234f1275887ba57659b7e20b6705175b19588ba47fdbdf3ce53",
+    "model:3f64be3076454df13e60814703bd250caf738620efc6b79ed29bf9d29f72711a",
+    "model:1c4847a502bc77806639f8036d04c2668ad484aaa681a8d8b827d4faae15e476",
+    "model:ad8b8130af1a0360e68601c70d960e6e0fec8223b9a8e0632b0192bb055de0fb",
+    "model:bba3745988eaf12f738065afe0a552f7a4b8a1aa644ae1595fc485f495ab3cee",
+    "model:cd503e8824a21b71f46e7b72d31dc3ea6ac8a285fce769839c766764f46f096a",
+    "model:f01dc572cad601232027c36ca52edb540d362503ffcf0e1f4437536c14099abf",
+    "model:314e0c33ab3f8443c2fd351a12f1305dd52fc62e6a54afb250d23aa75237484a"
+  ],
+  "available_at": "2026-12-16T07:15:00Z",
+  "bound_packet_sha256": "65eba1feb8c6f6f9707789e0cbf6533baf9fdffa57ac872e10b8bc6badcd3651",
+  "candidate_claim_bindings": {
+    "cand-2026-12-16-gravenberch-unavailable": "model:f01dc572cad601232027c36ca52edb540d362503ffcf0e1f4437536c14099abf",
+    "cand-2026-12-16-lefee-unavailable": "model:bba3745988eaf12f738065afe0a552f7a4b8a1aa644ae1595fc485f495ab3cee",
+    "cand-2026-12-16-mcburnie-doubtful": "model:1c4847a502bc77806639f8036d04c2668ad484aaa681a8d8b827d4faae15e476",
+    "cand-2026-12-16-mitchell-unavailable": "model:22e3211739a17515f8a288f1836fb775e2ed4a7b1bc38b3f163a00d296196ca2",
+    "cand-2026-12-16-onana-unavailable": "model:b97b7f86f52e5b1e581ff1b634f9559f7721d9afa530c46eee17f2db96263581",
+    "cand-2026-12-16-ruggeri-available": "model:938dfaa293a92df130980dae0b64c576ba8d79277a7a49b5da65426ac26be603",
+    "cand-2026-12-16-saliba-available": "model:e0815a8e9098b3542b0159edc362bf21567a150158c33ba1180b13f64ebec406",
+    "cand-2026-12-16-tonali-unavailable": "model:bf71e86d3ae45234f1275887ba57659b7e20b6705175b19588ba47fdbdf3ce53",
+    "cand-2026-12-16-tosin-doubtful": "model:ad8b8130af1a0360e68601c70d960e6e0fec8223b9a8e0632b0192bb055de0fb",
+    "cand-2026-12-16-vanhecke-unavailable": "model:3f64be3076454df13e60814703bd250caf738620efc6b79ed29bf9d29f72711a",
+    "cand-2026-12-16-virgil-unavailable": "model:314e0c33ab3f8443c2fd351a12f1305dd52fc62e6a54afb250d23aa75237484a",
+    "cand-2026-12-16-xhaka-unavailable": "model:cd503e8824a21b71f46e7b72d31dc3ea6ac8a285fce769839c766764f46f096a"
+  },
+  "content_sha256": "7cabcca04d2ffeb7a92eabe530b305fb2d26ed96b2234b9f6c0d99cc7af9ef5f",
+  "coverage": {
+    "catalogue_club_count": 21,
+    "coverage_gaps": [],
+    "searched_club_count": 21,
+    "watchlist_player_count": 296
+  },
+  "decision_trace": [
+    {
+      "alternatives_rejected": [
+        "PL hub Le F\u00e9e/Xhaka/Wilson claims",
+        "Semenyo available re-emit",
+        "Cherki available stretch from Bradford cup goal",
+        "Forest Igor Jesus without readable body"
+      ],
+      "boundary_id": "lane-a-claim-selection",
+      "confidence": 0.78,
+      "conflicting_claim_ids": [],
+      "decision": "Prioritise first admit-ready SAFC Le F\u00e9e/Xhaka ISO, refresh Spurs Van Hecke/Tonali/Tosin and Mitchell, add LFC Virgil/Gravenberch; skip Semenyo available and PL hub",
+      "falsifiers": [
+        "SAFC declare Le F\u00e9e fit before GW16",
+        "Spurs name Van Hecke in XI",
+        "host fetch fails on safc.com"
+      ],
+      "rationale": "SAFC pages dated 15 Dec finally clear the Le F\u00e9e gap that failed via PL hub 403 on 15 Dec. Van Hecke illness remains the reconstructed-XV DEF hole. Semenyo recovery chain still blocked.",
+      "supporting_claim_ids": [
+        "model:bba3745988eaf12f738065afe0a552f7a4b8a1aa644ae1595fc485f495ab3cee",
+        "model:3f64be3076454df13e60814703bd250caf738620efc6b79ed29bf9d29f72711a",
+        "model:22e3211739a17515f8a288f1836fb775e2ed4a7b1bc38b3f163a00d296196ca2"
+      ]
+    },
+    {
+      "alternatives_rejected": [
+        "Force Alysson out for Le F\u00e9e return punt"
+      ],
+      "boundary_id": "player:2026-27:542:alysson-lock",
+      "confidence": 0.91,
+      "conflicting_claim_ids": [],
+      "decision": "Treat E.Le F\u00e9e as still unavailable; keep Alysson as locked replacement",
+      "falsifiers": [
+        "SAFC declare Le F\u00e9e available and he starts"
+      ],
+      "rationale": "Le Bris said return still too early on 15 Dec SAFC update; bootstrap remains i/0%.",
+      "supporting_claim_ids": [
+        "model:bba3745988eaf12f738065afe0a552f7a4b8a1aa644ae1595fc485f495ab3cee"
+      ]
+    }
+  ],
+  "discovery_binding_verified": true,
+  "discovery_sha256": "6ed31db2269388cb301aa186171b0b0beebdd135b59b680d574dd69aa2cb063c",
+  "duplicate_claim_ids": [],
+  "fetched_documents": [
+    {
+      "source_hash_sha256": "66a5b12f667f5ae42a61f0bded0184442ddda24779d0ee5fc0364b58f265d401",
+      "source_url": "https://www.arsenal.com/news/team-news-saliba-returns-as-arteta-makes-five-changes-aVd3F9y1Si4V"
+    },
+    {
+      "source_hash_sha256": "72df77b1193b3a19bfddd7eb41b9da791a43c9a00cee5f0ed497334ae72ca06e",
+      "source_url": "https://www.avfc.co.uk/news/2026/december/13/prematch-making-the-trip-across-the-midlands/"
+    },
+    {
+      "source_hash_sha256": "5208b20a75d919eabfd40834d71bafcd51d718bd863e4fce24e1f8c10a8b75ec",
+      "source_url": "https://www.cpfc.co.uk/news/first-team/team-news-confirmed-line-up-for-manchester-united/"
+    },
+    {
+      "source_hash_sha256": "bbf4ae2a9a31978a20a01edc8d99821cf889d0b0eca880f8f0856c9916692f6b",
+      "source_url": "https://www.liverpoolfc.com/news/lfc-injury-update-virgil-van-dijk-ryan-gravenberch-and-wataru-endo"
+    },
+    {
+      "source_hash_sha256": "0ae6aa05d84dcde4418b8f77673179f9572e6e7a1f6b87b0539e0f44d0db2a58",
+      "source_url": "https://www.safc.com/news/2026/december/15/le-bris--team-news-update-and-previews-carabao-cup-quarter-final/"
+    },
+    {
+      "source_hash_sha256": "292adf1031ed9d33f9adb61a705194bee97f0e170affde92ae0f41402a34fb64",
+      "source_url": "https://www.tottenhamhotspur.com/news/1271131/de-zerbi-explains-tonali-and-van-heckes-absence"
+    },
+    {
+      "source_hash_sha256": "1acf0afa11469793cd068fbfa07e8845394041e69dc0d2cce0488ac351ab3663",
+      "source_url": "https://www.tottenhamhotspur.com/news/1271167/robertos-update-on-tosins-injury-at-hull"
+    },
+    {
+      "source_hash_sha256": "0f7ae43c73a6998513dc4d4b21148aef214b22797205998a206827bf9cf3e1da",
+      "source_url": "https://www.wearehullcity.co.uk/news/2026/december/14/hull-city-2-0-tottenham-hotspur/"
+    }
+  ],
+  "model": {
+    "display_name": "Composer 2.5",
+    "id": "composer-2.5"
+  },
+  "model_run_sha256": "9ad412a4f0838e3aae09df21c6c0c20976de3eaa7ca59a2a1e6abd8c1bcd6d25",
+  "observed_at": "2026-12-16T07:03:43Z",
+  "prior_ledger_sha256": "5db467d88b590bd20876d4dca24a4735aa18a67482c5e5889bc891c034efdd53",
+  "prompt": {
+    "path": "prompts/daily-news-research/v1.md",
+    "sha256": "aa16a74c772ee86f38f4b4224a62f1bcf63c5048169584e409d8cb4b85c4a380",
+    "version": "v1"
+  },
+  "prompt_sha256_verified": "aa16a74c772ee86f38f4b4224a62f1bcf63c5048169584e409d8cb4b85c4a380",
+  "rejected_claims": [],
+  "resulting_ledger_sha256": "3e773f807b8b469b0c0c224f2ceae3ed9caa541308cf9f71ca505c172f1fcee7",
+  "run_id": "composer-2.5:2026-12-16T07:03:43Z",
+  "schema_version": "model-evidence-ingest-audit-v1",
+  "signal_checks": {
+    "acceptance_rate": 1.0,
+    "accepted_count": 12,
+    "candidate_count": 12,
+    "decision_trace_count": 2,
+    "decision_trace_linked_count": 2,
+    "duplicate_count": 0,
+    "rejected_count": 0,
+    "review_flags": []
+  },
+  "source_policy": "model_assisted_ephemeral_citation",
+  "status": "complete"
+}
