@@ -1,0 +1,149 @@
+{
+  "accepted_claim_ids": [
+    "model:62840d00a00b5d19cf033638d276ae90be7c2e3329f0495c574fd608e785d9d9",
+    "model:66db2c51f64676c525fb59b7ab179a1d67f57cb6b11ca639832cf2015287e5e5",
+    "model:bdcf9512e09999e06f768787d392048ac4c0993cd6e3764f0305ea967472ec6b",
+    "model:712ec49df7060ca64701b896be07a0b2957dcf59e7f57d9d4bd1ab04e92a4579",
+    "model:8af5123cfde1f9b640e148c3bb9f111d818a52f95f6a0a65d55dd2d0409e56a7",
+    "model:fc0eb511a6f98e05986d883c54316fab33e9b2882cfeb7210b8be7ba6dae3257",
+    "model:9463742933a099cd0776d877e1fd6d4b34574b5bd887e9c576e8b923dd9c1d76",
+    "model:9bf8e1c857855087b96339705af83cb083bc46974e498f1c3b805ba2333dccdc",
+    "model:592238b0a127ba7755314e0dcce146699d9f745b3e13c0fc770fdd6016f922b9",
+    "model:48a7656c5facf434c031f25a2701818a883f6a8e49d345e1a0a2f6fc5e8f1b7d",
+    "model:3587317d6e3defba68cc1d73d7b284cd2b6866f46f59d1d5227537d0fd721d0b",
+    "model:d168a348cf7d79ea6d88b80f486c1eb80550cd7479b8978915308da110a2ee2c"
+  ],
+  "available_at": "2026-12-17T07:20:00Z",
+  "bound_packet_sha256": "65eba1feb8c6f6f9707789e0cbf6533baf9fdffa57ac872e10b8bc6badcd3651",
+  "candidate_claim_bindings": {
+    "model:0f73ddd916d5919ad6ab8edcedf0c8f22a702b993402f85c49ece365e76ee4e7": "model:62840d00a00b5d19cf033638d276ae90be7c2e3329f0495c574fd608e785d9d9",
+    "model:36c2f4d01b7ea835b06ab64f22b63e43026d0fa678ebfcb0ca0369a79d6b6916": "model:bdcf9512e09999e06f768787d392048ac4c0993cd6e3764f0305ea967472ec6b",
+    "model:5cc6281b7c7318a1ee9a7a68e953e45898977bc3e4b79359f4aa4efee56da7d8": "model:3587317d6e3defba68cc1d73d7b284cd2b6866f46f59d1d5227537d0fd721d0b",
+    "model:6066bf8affa4035a43d79cb34409d52cd7ec882ea51c1049ce70ddbb1e701cc8": "model:592238b0a127ba7755314e0dcce146699d9f745b3e13c0fc770fdd6016f922b9",
+    "model:65757b1b4e330607867abe968c1f358303b550c360e3779654ee2df7a1c2107a": "model:48a7656c5facf434c031f25a2701818a883f6a8e49d345e1a0a2f6fc5e8f1b7d",
+    "model:969e95788ce0fb4825913ceb4e994a899c06e9d3ee2fdd578110a55c2a339f9a": "model:712ec49df7060ca64701b896be07a0b2957dcf59e7f57d9d4bd1ab04e92a4579",
+    "model:c3956f10fdfde2fb44767ae8367da17bfe6af10f8916df85e49374243a640346": "model:8af5123cfde1f9b640e148c3bb9f111d818a52f95f6a0a65d55dd2d0409e56a7",
+    "model:cfa40493fcbbf0347e97f4a00af442a417de8f7d6becd60f2b81892f24a717ac": "model:66db2c51f64676c525fb59b7ab179a1d67f57cb6b11ca639832cf2015287e5e5",
+    "model:d0ee09ce200a2442dd64ab77ff454da3696ad0aa5d2f45b26186531977f834e8": "model:fc0eb511a6f98e05986d883c54316fab33e9b2882cfeb7210b8be7ba6dae3257",
+    "model:ed812cda6721dd33a398bf448c21226275291543b9cc6c05e391a3b8f1fa5cff": "model:9463742933a099cd0776d877e1fd6d4b34574b5bd887e9c576e8b923dd9c1d76",
+    "model:f25edf129576608bce6828de672c56df98c798b42996aad5e320580ef25c6b01": "model:9bf8e1c857855087b96339705af83cb083bc46974e498f1c3b805ba2333dccdc",
+    "model:f835c3522fa5eec6bd3fa172d986630adba29252f662fc35a50c656e44dc1373": "model:d168a348cf7d79ea6d88b80f486c1eb80550cd7479b8978915308da110a2ee2c"
+  },
+  "content_sha256": "d719a895895763903b1d1eec32f3ef615a6a7c33e1c45605f4b0697ea14da56e",
+  "coverage": {
+    "catalogue_club_count": 21,
+    "coverage_gaps": [],
+    "searched_club_count": 21,
+    "watchlist_player_count": 304
+  },
+  "decision_trace": [
+    {
+      "alternatives_rejected": [
+        "Re-emit Semenyo available from Bradford XI",
+        "Claim Saka unavailable from Dec11 Arteta pages outside gate",
+        "Claim Emegha from Dec12 Chelsea page aged out of discovery"
+      ],
+      "boundary_id": "lane-a-claim-selection",
+      "confidence": 0.8,
+      "conflicting_claim_ids": [],
+      "decision": "Admit Mitchell Dec16 Frank refresh, Dunk re-injury, McBurnie quad POTM, Spurs/LFC/SAFC availability refreshes, Evanilson/Cherki started_match; skip Semenyo available and aged Chelsea Emegha/Arsenal Saka pages",
+      "falsifiers": [
+        "Spurs name Van Hecke in GW16 XI",
+        "Frank clears Mitchell to start vs Sunderland Sunday",
+        "SAFC declare Le F\u00e9e fit"
+      ],
+      "rationale": "72h gate from 2026-12-17T07:02:03Z drops Dec13 Arsenal/Villa pages. Mitchell midweek-too-early is the key reconstructed-XV delta. Semenyo recovery chain still blocked per prior host policy. Saka FPL i/0% noted briefing-only without in-gate Arsenal URL.",
+      "supporting_claim_ids": [
+        "model:48a7656c5facf434c031f25a2701818a883f6a8e49d345e1a0a2f6fc5e8f1b7d",
+        "model:3587317d6e3defba68cc1d73d7b284cd2b6866f46f59d1d5227537d0fd721d0b",
+        "model:9bf8e1c857855087b96339705af83cb083bc46974e498f1c3b805ba2333dccdc"
+      ]
+    },
+    {
+      "alternatives_rejected": [
+        "Start Mitchell in reconstructed XI"
+      ],
+      "boundary_id": "mitchell-bench",
+      "confidence": 0.9,
+      "conflicting_claim_ids": [],
+      "decision": "Treat Mitchell as still unavailable for GW16 planning; keep benched",
+      "falsifiers": [
+        "CPFC name Mitchell in Sunday XI"
+      ],
+      "rationale": "Frank said midweek too early and only a chance for Sunday league vs Sunderland.",
+      "supporting_claim_ids": [
+        "model:48a7656c5facf434c031f25a2701818a883f6a8e49d345e1a0a2f6fc5e8f1b7d"
+      ]
+    }
+  ],
+  "discovery_binding_verified": true,
+  "discovery_sha256": "cf07349fd78da2a8977eba2f59875a9290b22ac13b0d07d52d901a0cd745a1d7",
+  "duplicate_claim_ids": [],
+  "fetched_documents": [
+    {
+      "source_hash_sha256": "843e5f769643c620b2f28c69935d8efbf112bd9941dbe7036be080811372b203",
+      "source_url": "https://www.afcb.co.uk/news/2026/december/16/match-report-v-liverpool/"
+    },
+    {
+      "source_hash_sha256": "96ae7608037701d5443534a610931d7f34f2a9b4f98540496c7f2d9dcc653dbf",
+      "source_url": "https://www.brightonandhovealbion.com/media-article/every-word-from-fabian-hurzelers-pre-panathinaikos-press-conference"
+    },
+    {
+      "source_hash_sha256": "923bfd535e732416626be05e128924ab7619e24742e309de97a679b2b87918b8",
+      "source_url": "https://www.cpfc.co.uk/news/first-team/frank-on-carabao-cup-glory-team-news-and-sunderland-double-header/"
+    },
+    {
+      "source_hash_sha256": "9858dd1ec0e31dee66e16083992b9f5b63fe7149c0a3d4c460d15941f1b65bc9",
+      "source_url": "https://www.liverpoolfc.com/news/lfc-injury-update-virgil-van-dijk-ryan-gravenberch-and-wataru-endo"
+    },
+    {
+      "source_hash_sha256": "77fd98cd738672dc60ee3225ba61f6d9b8aa07eb6c12a9db1ce5e96333d2133c",
+      "source_url": "https://www.mancity.com/news/mens/team-news-manchester-city-bradford-city-carabao-cup-63932951"
+    },
+    {
+      "source_hash_sha256": "e57fa0b434010ead892a65cb8d94ac06aa8289aead2a1adf7b650ab2c0ca5d77",
+      "source_url": "https://www.safc.com/news/2026/december/15/le-bris--team-news-update-and-previews-carabao-cup-quarter-final/"
+    },
+    {
+      "source_hash_sha256": "22e270925b4590052e94adf851286bc7c32704f65e00821fb7e8d7f56fe6f593",
+      "source_url": "https://www.tottenhamhotspur.com/news/1271131/de-zerbi-explains-tonali-and-van-heckes-absence"
+    },
+    {
+      "source_hash_sha256": "696184d332b3891a94fcb654cb6baa0255b08975dd03c0f3a2f521ce002880c8",
+      "source_url": "https://www.tottenhamhotspur.com/news/1271167/robertos-update-on-tosins-injury-at-hull"
+    },
+    {
+      "source_hash_sha256": "3683cafd83f5bfb42ae1b093469f201eaac0d60236805a423ba71a3757d6c99c",
+      "source_url": "https://www.wearehullcity.co.uk/news/2026/december/15/mcburnie-voted-uber-eats-player-of-the-match-v-spurs/"
+    }
+  ],
+  "model": {
+    "display_name": "Composer 2.5",
+    "id": "composer-2.5"
+  },
+  "model_run_sha256": "47d78e32be8dc2a753190baab46f55358dd1465c05add7e69cb13f441b74cf37",
+  "observed_at": "2026-12-17T07:02:03Z",
+  "prior_ledger_sha256": "3e773f807b8b469b0c0c224f2ceae3ed9caa541308cf9f71ca505c172f1fcee7",
+  "prompt": {
+    "path": "prompts/daily-news-research/v1.md",
+    "sha256": "aa16a74c772ee86f38f4b4224a62f1bcf63c5048169584e409d8cb4b85c4a380",
+    "version": "v1"
+  },
+  "prompt_sha256_verified": "aa16a74c772ee86f38f4b4224a62f1bcf63c5048169584e409d8cb4b85c4a380",
+  "rejected_claims": [],
+  "resulting_ledger_sha256": "f4e320b1f060b7b312b28222068ae793b6664a2a43d9ddbfd66c7f8235cbb9a5",
+  "run_id": "composer-2.5:2026-12-17T07:02:03Z",
+  "schema_version": "model-evidence-ingest-audit-v1",
+  "signal_checks": {
+    "acceptance_rate": 1.0,
+    "accepted_count": 12,
+    "candidate_count": 12,
+    "decision_trace_count": 2,
+    "decision_trace_linked_count": 2,
+    "duplicate_count": 0,
+    "rejected_count": 0,
+    "review_flags": []
+  },
+  "source_policy": "model_assisted_ephemeral_citation",
+  "status": "complete"
+}
