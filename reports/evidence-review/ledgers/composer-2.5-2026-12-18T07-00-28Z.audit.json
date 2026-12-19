@@ -1,0 +1,171 @@
+{
+  "accepted_claim_ids": [
+    "model:edec63866049ec8ea836d55957bfff7004d5d50e5e35fc9ed4c4d7622a825f17",
+    "model:97cb7072f78b40870d638c128d04722221a6b67e9a633974e466e171cc268eb8",
+    "model:d4afeeafdc08e2568b040e459c2b8d510ee841ab9f3e8bc4bcfecf7c316bbeb0",
+    "model:dad1918014c7d40b970220fac5c7c3ccdf93fd84c0d97a869c213cc288397258",
+    "model:86900e87fb68862b9c76fd71b918daa17c42b55ec5f3db6106ddaafbffc857aa",
+    "model:754d3fa2f33ff05ebaddb948ce5c8307ad4935a9165b428398b9da4ceaff9137",
+    "model:ea2d9d0e110ba43393514b90812be0acd37fdc7e2b8e3b7af111beb7da65639a",
+    "model:a6492feb57e02bc09d134b4d9764eb9b89ae1507b8d621483faa5e86c8d22739",
+    "model:4e53e5dafccf2b044ac8fc4fb4c480c7c6e69591a96368f1f4ba0c0de15e748d",
+    "model:4efadc5593f911f71210a48a552ae9c97a084a90add92c601c983ac6edf965d2"
+  ],
+  "available_at": "2026-12-18T07:35:00Z",
+  "bound_packet_sha256": "65eba1feb8c6f6f9707789e0cbf6533baf9fdffa57ac872e10b8bc6badcd3651",
+  "candidate_claim_bindings": {
+    "cand-aaronson-out-2026-12-17": "model:86900e87fb68862b9c76fd71b918daa17c42b55ec5f3db6106ddaafbffc857aa",
+    "cand-caicedo-fit-2026-12-17": "model:fabac57a78f800a29f30b4ca7bb61a548f336b8e0d784a0883a7e4991a336862",
+    "cand-dcl-doubt-2026-12-17": "model:754d3fa2f33ff05ebaddb948ce5c8307ad4935a9165b428398b9da4ceaff9137",
+    "cand-dunk-reinjury-2026-12-17": "model:dad1918014c7d40b970220fac5c7c3ccdf93fd84c0d97a869c213cc288397258",
+    "cand-emegha-out-2026-12-17": "model:4e53e5dafccf2b044ac8fc4fb4c480c7c6e69591a96368f1f4ba0c0de15e748d",
+    "cand-evanilson-squad-2026-12-17": "model:a6492feb57e02bc09d134b4d9764eb9b89ae1507b8d621483faa5e86c8d22739",
+    "cand-grav-out-2026-12-15": "model:edec63866049ec8ea836d55957bfff7004d5d50e5e35fc9ed4c4d7622a825f17",
+    "cand-jp-training-2026-12-17": "model:4efadc5593f911f71210a48a552ae9c97a084a90add92c601c983ac6edf965d2",
+    "cand-mitchell-chance-2026-12-16": "model:d4afeeafdc08e2568b040e459c2b8d510ee841ab9f3e8bc4bcfecf7c316bbeb0",
+    "cand-okafor-out-2026-12-17": "model:ea2d9d0e110ba43393514b90812be0acd37fdc7e2b8e3b7af111beb7da65639a",
+    "cand-stach-fit-2026-12-17": "model:50b577768dbca6ed9be2b00eec5b87c81859ae28ccf5f6cb1d9f92400d0e30a0",
+    "cand-virgil-out-2026-12-15": "model:97cb7072f78b40870d638c128d04722221a6b67e9a633974e466e171cc268eb8"
+  },
+  "content_sha256": "5933a6069f1d9526fd9d347f5d0a66b634973eb183f56ebe8f2c95cb5886ddaf",
+  "coverage": {
+    "catalogue_club_count": 21,
+    "coverage_gaps": [],
+    "searched_club_count": 21,
+    "watchlist_player_count": 193
+  },
+  "decision_trace": [
+    {
+      "alternatives_rejected": [
+        "Emit Jo\u00e3o Pedro available after optimistic quote",
+        "Re-emit Semenyo available without supersession chain",
+        "Invent SAFC published_at to force Xhaka setback into ledger",
+        "Force Spurs Van Hecke available from gallery without named clearance"
+      ],
+      "boundary_id": "lane-a-claim-selection",
+      "confidence": 0.82,
+      "conflicting_claim_ids": [],
+      "decision": "Admit Chelsea JP training/Emegha out/Caicedo fit, Dunk/Mitchell refreshes, LFC Virgil/Gravenberch, Leeds Aaronson/Okafor/DCL/Stach, Evanilson squad-health; skip SAFC Dec17 (no published_at), Semenyo available, Spurs Dec14 aged out of 72h",
+      "falsifiers": [
+        "Chelsea name Jo\u00e3o Pedro in Monday XI",
+        "Frank names Mitchell to start Sunday",
+        "SAFC publish dated Xhaka/Le F\u00e9e update with ISO timestamp",
+        "Spurs clear Van Hecke into Liverpool XI"
+      ],
+      "rationale": "72h gate from 2026-12-18T07:00:28Z drops Spurs Van Hecke/Tonali Dec14 pages and Arsenal/Villa Dec11-13 pages. SAFC Xhaka setback confirmed by browser but omitted from discovery without machine-readable published_at. Jo\u00e3o Pedro kept doubtful+training rather than available.",
+      "supporting_claim_ids": [
+        "model:4efadc5593f911f71210a48a552ae9c97a084a90add92c601c983ac6edf965d2",
+        "model:4e53e5dafccf2b044ac8fc4fb4c480c7c6e69591a96368f1f4ba0c0de15e748d",
+        "model:fabac57a78f800a29f30b4ca7bb61a548f336b8e0d784a0883a7e4991a336862",
+        "model:dad1918014c7d40b970220fac5c7c3ccdf93fd84c0d97a869c213cc288397258",
+        "model:d4afeeafdc08e2568b040e459c2b8d510ee841ab9f3e8bc4bcfecf7c316bbeb0",
+        "model:97cb7072f78b40870d638c128d04722221a6b67e9a633974e466e171cc268eb8",
+        "model:edec63866049ec8ea836d55957bfff7004d5d50e5e35fc9ed4c4d7622a825f17",
+        "model:86900e87fb68862b9c76fd71b918daa17c42b55ec5f3db6106ddaafbffc857aa",
+        "model:ea2d9d0e110ba43393514b90812be0acd37fdc7e2b8e3b7af111beb7da65639a",
+        "model:754d3fa2f33ff05ebaddb948ce5c8307ad4935a9165b428398b9da4ceaff9137",
+        "model:50b577768dbca6ed9be2b00eec5b87c81859ae28ccf5f6cb1d9f92400d0e30a0",
+        "model:a6492feb57e02bc09d134b4d9764eb9b89ae1507b8d621483faa5e86c8d22739"
+      ]
+    },
+    {
+      "alternatives_rejected": [
+        "available + returned_to_training into XV"
+      ],
+      "boundary_id": "joao-pedro-status",
+      "confidence": 0.88,
+      "conflicting_claim_ids": [],
+      "decision": "Treat Jo\u00e3o Pedro as doubtful after return to training, not match-available yet",
+      "falsifiers": [
+        "Alonso confirms Jo\u00e3o Pedro starts vs Villa"
+      ],
+      "rationale": "Alonso is optimistic after three training days but still assessing before Monday; prefer doubtful over available until a start or declared_fit for the match.",
+      "supporting_claim_ids": [
+        "model:4efadc5593f911f71210a48a552ae9c97a084a90add92c601c983ac6edf965d2"
+      ]
+    }
+  ],
+  "discovery_binding_verified": true,
+  "discovery_sha256": "c1d2c6fd662f67c4f6e9cf13ef0468c8c7603246e08232d5dca9c46263aa867b",
+  "duplicate_claim_ids": [],
+  "fetched_documents": [
+    {
+      "source_hash_sha256": "276c9ff1bb2b93ca6ca0254443bdacce35b378c23b0b4ee1cc780f9d7f3b934d",
+      "source_url": "https://www.afcb.co.uk/news/2026/december/17/marco-rose-provides-injury-update-and-coventry-preview/"
+    },
+    {
+      "source_hash_sha256": "79e3387d77f2645e10e60ed147fcce6acc6f00b807c5c26ec56fdbfc966cb486",
+      "source_url": "https://www.brightonandhovealbion.com/media-article/every-word-from-fabian-hurzelers-pre-panathinaikos-press-conference"
+    },
+    {
+      "source_hash_sha256": "10e7ba85f53c7aebde35ad02f9320e4e48eb24f1616839a6a73076af7572d76d",
+      "source_url": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-aston-villa?ssoc=1"
+    },
+    {
+      "source_hash_sha256": "524accb4cf7751fb1f38fe1b321734bd915018489992ef82b04cd416a00f4c13",
+      "source_url": "https://www.cpfc.co.uk/news/first-team/frank-on-carabao-cup-glory-team-news-and-sunderland-double-header/"
+    },
+    {
+      "source_hash_sha256": "9aff201424ec672a5383bfad15d2ad5bd4ba3e0828981d80b38ac81692b2fe6d",
+      "source_url": "https://www.leedsunited.com/en/news/daniel-farkes-team-news-after-tricky-week-at-thorp-arch-as-harry-wilson-eyes-another-reunion"
+    },
+    {
+      "source_hash_sha256": "9c5e0c7f27748c9042fa46523fba167f8b7a3948a4bf3dccd9af0d24830fffc1",
+      "source_url": "https://www.liverpoolfc.com/news/lfc-injury-update-virgil-van-dijk-ryan-gravenberch-and-wataru-endo"
+    }
+  ],
+  "model": {
+    "display_name": "Composer 2.5",
+    "id": "composer-2.5"
+  },
+  "model_run_sha256": "ed331b7f13a49a529b31d5d56a3156f81aefa34e5e018d848ccd84a452d39f2e",
+  "observed_at": "2026-12-18T07:00:28Z",
+  "prior_ledger_sha256": "f4e320b1f060b7b312b28222068ae793b6664a2a43d9ddbfd66c7f8235cbb9a5",
+  "prompt": {
+    "path": "prompts/daily-news-research/v1.md",
+    "sha256": "aa16a74c772ee86f38f4b4224a62f1bcf63c5048169584e409d8cb4b85c4a380",
+    "version": "v1"
+  },
+  "prompt_sha256_verified": "aa16a74c772ee86f38f4b4224a62f1bcf63c5048169584e409d8cb4b85c4a380",
+  "rejected_claims": [
+    {
+      "candidate_claim_id": "cand-stach-fit-2026-12-17",
+      "claim_text": "Farke said Anton Stach enjoyed a full week of training after recent niggles (toe, finger, hip), training with the group each day and needing that normality.",
+      "club_id": "leeds",
+      "player_uid": "player:2026-27:335",
+      "reasons": [
+        "recovery must supersede every unresolved absence or doubt"
+      ],
+      "source_url": "https://www.leedsunited.com/en/news/daniel-farkes-team-news-after-tricky-week-at-thorp-arch-as-harry-wilson-eyes-another-reunion",
+      "why_relevant": "Supports Stach availability for Leeds\u2019 home fixture vs Fulham."
+    },
+    {
+      "candidate_claim_id": "cand-caicedo-fit-2026-12-17",
+      "claim_text": "Alonso said Moises Caicedo is fine for Monday\u2019s Aston Villa game after the knock that forced him off against Manchester City, confirming he is feeling better and okay to play.",
+      "club_id": "chelsea",
+      "player_uid": "player:2026-27:159",
+      "reasons": [
+        "recovery must supersede every unresolved absence or doubt"
+      ],
+      "source_url": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-aston-villa?ssoc=1",
+      "why_relevant": "Clears Caicedo minutes uncertainty ahead of Chelsea\u2019s home fixture vs Villa."
+    }
+  ],
+  "resulting_ledger_sha256": "f2e0803ee60abd44e2461cf0b6bf31c38bc7db6ae9aeb2d402216efc43e66dc0",
+  "run_id": "composer-2.5:2026-12-18T07:00:28Z",
+  "schema_version": "model-evidence-ingest-audit-v1",
+  "signal_checks": {
+    "acceptance_rate": 0.833333,
+    "accepted_count": 10,
+    "candidate_count": 12,
+    "decision_trace_count": 2,
+    "decision_trace_linked_count": 2,
+    "duplicate_count": 0,
+    "rejected_count": 2,
+    "review_flags": [
+      "model_candidates_rejected"
+    ]
+  },
+  "source_policy": "model_assisted_ephemeral_citation",
+  "status": "degraded"
+}
