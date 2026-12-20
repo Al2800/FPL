@@ -1,0 +1,271 @@
+{
+  "accepted_claim_ids": [
+    "model:329581ba0cd0abff49586d23279797217235efb5866f27e047617cf8b6e4126c",
+    "model:dee4e0b96353b5bde97b83942982effa3bb8fa440fec7ceaa1d7f4609819c66f",
+    "model:ca520c2c69550f2e10b7f4f41a62cd1b7e538d208dc12cfddf82a89dfd5b3113",
+    "model:891049c0b8e155da0986e02e65b2deddb11ab4b3d850e226aff8185e98c48bfa",
+    "model:6751308b1a6d983d9466120a6c4810d834346107ee82ef0a462f0d840df0a1ee",
+    "model:159a3070c3ff104b1155187291c252c1988bebac6fce2f0ef22ba78708a43dc7",
+    "model:5a91c8f9b15a7a32cab2a9753a161f143c31536d7abff1f522cb21a123097e51",
+    "model:7d6e120130d76fcaaafdd4fe8389a2f33dd902b86c54b38760ea95a4c2dbd66a",
+    "model:76d6f0462711bc258b4b5f36ecfa0875c8a8511178c41109ae65ccec4050b1d5",
+    "model:2d2db00f1bb924e50c1fd714a03cf8dc390d471acce581829c1a22587f9bac6a",
+    "model:2a82a2145d98a9ccef7d1cb90c51df6a9765e43229994b322e22707d8d6cac58",
+    "model:b736afda0da3b24f675bdcc7ad96a6c3dc77aacbc2d307b54b987a28cebf24f3",
+    "model:eed13d03b3f209e69e3342811bcbfdea197de90aff242a02476bec09ce1dd016",
+    "model:4269df471dd901fd2225047329ac05a8dd28f6359323574c276d0d9983c020c2",
+    "model:ef587b9b5258cf0e353636bde19eeed9aa797e34ed267202616a6a4dd2361d02",
+    "model:edb3d87d1336fda5d51cf99c601437c4a5f1e9386beb951a3bb5b942ddc63b7e",
+    "model:a32a5a5e1796fc3d4c2bb328938f5a51df1b08588ad8d29076cca815b3b75a93",
+    "model:f034d1e04437bbce765d0a90731c903813ece06aae4c4e4730f93702740f180c",
+    "model:7e6f845e0ef87123166de89f37ae008cd2b4d89d2855982f01080d3c0958ab59"
+  ],
+  "available_at": "2026-12-20T07:45:00Z",
+  "bound_packet_sha256": "65eba1feb8c6f6f9707789e0cbf6533baf9fdffa57ac872e10b8bc6badcd3651",
+  "candidate_claim_bindings": {
+    "cand-aaronson-unavailable-2026-12-17": "model:dee4e0b96353b5bde97b83942982effa3bb8fa440fec7ceaa1d7f4609819c66f",
+    "cand-bogle-started-ful-2026-12-19": "model:edb3d87d1336fda5d51cf99c601437c4a5f1e9386beb951a3bb5b942ddc63b7e",
+    "cand-caicedo-available-2026-12-18": "model:403d5c33868d093dd78eb9715094d09e80192c2da2a3fbe7c8b956e44835c3e4",
+    "cand-dcl-started-ful-2026-12-19": "model:d3ea37f12724cca63a71b6095ce761b68ffee4eec11412d39335eb567ae6bebd",
+    "cand-dunk-unavailable-2026-12-17": "model:329581ba0cd0abff49586d23279797217235efb5866f27e047617cf8b6e4126c",
+    "cand-emegha-out-weeks-2026-12-18": "model:891049c0b8e155da0986e02e65b2deddb11ab4b3d850e226aff8185e98c48bfa",
+    "cand-evanilson-started-cov-2026-12-19": "model:a32a5a5e1796fc3d4c2bb328938f5a51df1b08588ad8d29076cca815b3b75a93",
+    "cand-goretzka-unavailable-2026-12-18": "model:6751308b1a6d983d9466120a6c4810d834346107ee82ef0a462f0d840df0a1ee",
+    "cand-gravenberch-unavailable-2026-12-18": "model:159a3070c3ff104b1155187291c252c1988bebac6fce2f0ef22ba78708a43dc7",
+    "cand-haaland-started-hull-2026-12-19": "model:7e6f845e0ef87123166de89f37ae008cd2b4d89d2855982f01080d3c0958ab59",
+    "cand-joaopedro-doubtful-2026-12-18": "model:5a91c8f9b15a7a32cab2a9753a161f143c31536d7abff1f522cb21a123097e51",
+    "cand-lefee-doubtful-2026-12-18": "model:7d6e120130d76fcaaafdd4fe8389a2f33dd902b86c54b38760ea95a4c2dbd66a",
+    "cand-lindelof-unavailable-2026-12-18": "model:76d6f0462711bc258b4b5f36ecfa0875c8a8511178c41109ae65ccec4050b1d5",
+    "cand-mitchell-unavailable-2026-12-18": "model:2d2db00f1bb924e50c1fd714a03cf8dc390d471acce581829c1a22587f9bac6a",
+    "cand-okafor-unavailable-2026-12-17": "model:ca520c2c69550f2e10b7f4f41a62cd1b7e538d208dc12cfddf82a89dfd5b3113",
+    "cand-saka-unavailable-2026-12-18": "model:2a82a2145d98a9ccef7d1cb90c51df6a9765e43229994b322e22707d8d6cac58",
+    "cand-tonali-started-liv-2026-12-19": "model:2cf3872d690ee1ad1a96e7bff4e8494e7bcee65b9c101be94a8baa3e765ee458",
+    "cand-tosin-unavailable-2026-12-18": "model:b736afda0da3b24f675bdcc7ad96a6c3dc77aacbc2d307b54b987a28cebf24f3",
+    "cand-vanhecke-started-liv-2026-12-19": "model:cb651b04da3d75c5e838b31aa146cb9cda52056b2ca2e2f41fcfb9f8a09771f5",
+    "cand-virgil-doubtful-2026-12-18": "model:eed13d03b3f209e69e3342811bcbfdea197de90aff242a02476bec09ce1dd016",
+    "cand-wilson-unavailable-2026-12-18": "model:4269df471dd901fd2225047329ac05a8dd28f6359323574c276d0d9983c020c2",
+    "cand-wissa-suspended-gw17-2026-12-19": "model:f034d1e04437bbce765d0a90731c903813ece06aae4c4e4730f93702740f180c",
+    "cand-wood-unavailable-2026-12-18": "model:ef587b9b5258cf0e353636bde19eeed9aa797e34ed267202616a6a4dd2361d02"
+  },
+  "content_sha256": "eab759590d6a5137537cc4d4fab8d907d07521cf7d23b0b3eb5be8ab86713bfc",
+  "coverage": {
+    "catalogue_club_count": 21,
+    "coverage_gaps": [],
+    "searched_club_count": 21,
+    "watchlist_player_count": 313
+  },
+  "decision_trace": [
+    {
+      "alternatives_rejected": [
+        "Emit Semenyo available without clean supersession chain",
+        "Treat Jo\u00e3o Pedro as available from training-only quotes",
+        "Skip Wissa suspension because Newcastle site search was empty",
+        "Force E.Le F\u00e9e back into reconstructed XV on could-return preview"
+      ],
+      "boundary_id": "lane-a-claim-selection",
+      "confidence": 0.86,
+      "conflicting_claim_ids": [],
+      "decision": "Admit Haaland/Van Hecke/Tonali/DCL/Bogle/Evanilson started_match recoveries, Wissa GW17 suspension, Mitchell/Emegha/Dunk/Aaronson/Okafor/Lindelof/Goretzka/Gravenberch/Saka/Wilson/Tosin/Wood outs, JP/Virgil/Le Fee doubtful, Caicedo declared_fit; skip Semenyo available",
+      "falsifiers": [
+        "Host rejects Van Hecke/Tonali started_match on supersession mechanics",
+        "Wissa suspension reversed or mis-listed",
+        "Alonso starts Jo\u00e3o Pedro vs Villa and owner revisits JP lock",
+        "Frank names Mitchell in XI before GW17"
+      ],
+      "rationale": "72h gate from 2026-12-20T07:00:40Z. Prefer started_match over declared_fit for Spurs recoveries after prior supersession rejects. Wissa suspension is official PL Fantasy list. Keep Jo\u00e3o Pedro doubtful despite training optimism. Do not re-emit Semenyo available. Newcastle catalogue domain empty \u2014 Wissa via premier-league row.",
+      "supporting_claim_ids": [
+        "model:7e6f845e0ef87123166de89f37ae008cd2b4d89d2855982f01080d3c0958ab59",
+        "model:cb651b04da3d75c5e838b31aa146cb9cda52056b2ca2e2f41fcfb9f8a09771f5",
+        "model:2cf3872d690ee1ad1a96e7bff4e8494e7bcee65b9c101be94a8baa3e765ee458",
+        "model:d3ea37f12724cca63a71b6095ce761b68ffee4eec11412d39335eb567ae6bebd",
+        "model:edb3d87d1336fda5d51cf99c601437c4a5f1e9386beb951a3bb5b942ddc63b7e",
+        "model:a32a5a5e1796fc3d4c2bb328938f5a51df1b08588ad8d29076cca815b3b75a93",
+        "model:f034d1e04437bbce765d0a90731c903813ece06aae4c4e4730f93702740f180c",
+        "model:2d2db00f1bb924e50c1fd714a03cf8dc390d471acce581829c1a22587f9bac6a",
+        "model:891049c0b8e155da0986e02e65b2deddb11ab4b3d850e226aff8185e98c48bfa",
+        "model:5a91c8f9b15a7a32cab2a9753a161f143c31536d7abff1f522cb21a123097e51",
+        "model:403d5c33868d093dd78eb9715094d09e80192c2da2a3fbe7c8b956e44835c3e4",
+        "model:329581ba0cd0abff49586d23279797217235efb5866f27e047617cf8b6e4126c",
+        "model:dee4e0b96353b5bde97b83942982effa3bb8fa440fec7ceaa1d7f4609819c66f",
+        "model:ca520c2c69550f2e10b7f4f41a62cd1b7e538d208dc12cfddf82a89dfd5b3113",
+        "model:76d6f0462711bc258b4b5f36ecfa0875c8a8511178c41109ae65ccec4050b1d5",
+        "model:6751308b1a6d983d9466120a6c4810d834346107ee82ef0a462f0d840df0a1ee",
+        "model:eed13d03b3f209e69e3342811bcbfdea197de90aff242a02476bec09ce1dd016",
+        "model:159a3070c3ff104b1155187291c252c1988bebac6fce2f0ef22ba78708a43dc7",
+        "model:2a82a2145d98a9ccef7d1cb90c51df6a9765e43229994b322e22707d8d6cac58",
+        "model:4269df471dd901fd2225047329ac05a8dd28f6359323574c276d0d9983c020c2",
+        "model:b736afda0da3b24f675bdcc7ad96a6c3dc77aacbc2d307b54b987a28cebf24f3",
+        "model:ef587b9b5258cf0e353636bde19eeed9aa797e34ed267202616a6a4dd2361d02",
+        "model:7d6e120130d76fcaaafdd4fe8389a2f33dd902b86c54b38760ea95a4c2dbd66a"
+      ]
+    },
+    {
+      "alternatives_rejected": [
+        "Hold Wissa through a 0-minute GW17 blank",
+        "Reverse Jo\u00e3o Pedro lock while still doubtful",
+        "Force Barnes into FWD slot (Barnes is MID)"
+      ],
+      "boundary_id": "wissa-replacement",
+      "confidence": 0.88,
+      "conflicting_claim_ids": [],
+      "decision": "Treat Wissa as unavailable for GW17 and prefer Calvert-Lewin started_match as primary reconstructed FWD replacement candidate",
+      "falsifiers": [
+        "DCL omitted or injured after Fulham start",
+        "Wissa ban overturned",
+        "Owner prefers FH17 over a single FWD hit"
+      ],
+      "rationale": "Official PL suspension list + FPL status=s/0%. DCL started vs Fulham after prior foot-knock doubtful tip; ep_next and form support the swap over reversing JP\u2192Evanilson.",
+      "supporting_claim_ids": [
+        "model:f034d1e04437bbce765d0a90731c903813ece06aae4c4e4730f93702740f180c",
+        "model:d3ea37f12724cca63a71b6095ce761b68ffee4eec11412d39335eb567ae6bebd",
+        "model:5a91c8f9b15a7a32cab2a9753a161f143c31536d7abff1f522cb21a123097e51",
+        "model:a32a5a5e1796fc3d4c2bb328938f5a51df1b08588ad8d29076cca815b3b75a93"
+      ]
+    }
+  ],
+  "discovery_binding_verified": true,
+  "discovery_sha256": "4f9b0a285d7ad6a28c9d341a246989a68286a4e6f430135eb6e88438c0e71b2a",
+  "duplicate_claim_ids": [],
+  "fetched_documents": [
+    {
+      "source_hash_sha256": "276c9ff1bb2b93ca6ca0254443bdacce35b378c23b0b4ee1cc780f9d7f3b934d",
+      "source_url": "https://www.afcb.co.uk/news/2026/december/19/team-news--/"
+    },
+    {
+      "source_hash_sha256": "c6fcee2fe8c4d82f6fcc7dfa647e97e832da92feaf439bc1e69e86220f009c81",
+      "source_url": "https://www.arsenal.com/news/every-word-of-mikels-pre-manchester-united-press-conference-aP4sq3h9x6Mk"
+    },
+    {
+      "source_hash_sha256": "610acd00990fb6fc39295bce6f5ecfa2598294851417bc7bfd1abbc7c59f583a",
+      "source_url": "https://www.avfc.co.uk/news/2026/december/18/prematch-team-news-for-chelsea-clash/"
+    },
+    {
+      "source_hash_sha256": "0bbab2f03414cdc5406cece39db778c7cbc03265f15870795c2ee317ebb50529",
+      "source_url": "https://www.brentfordfc.com/en/news/first-team-brentford-v-newcastle-united-team-news-injury-update"
+    },
+    {
+      "source_hash_sha256": "c2f7966056ba3a7d2a47ccf7b2677fdcc0ef2365ac66a5c88781194982f4abcd",
+      "source_url": "https://www.brightonandhovealbion.com/media-article/every-word-from-fabian-hurzelers-pre-panathinaikos-press-conference"
+    },
+    {
+      "source_hash_sha256": "bdeb0ab78650208123b58f500ec6f96de155aebfc51b58dc28543ffb8725f8fa",
+      "source_url": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-aston-villa?ssoc=1"
+    },
+    {
+      "source_hash_sha256": "3fe573caf080c926cdc75893811ff8f5e21bb65009c969540364b5056de69255",
+      "source_url": "https://www.cpfc.co.uk/news/first-team/team-news-frank-updates-ahead-of-sunderland-test/"
+    },
+    {
+      "source_hash_sha256": "ddaafca473294663ec940c34d738afd98dc50a4550c1bfd583c32d9fd21b702b",
+      "source_url": "https://www.leedsunited.com/en/news/daniel-farke-names-starting-xi-for-final-home-clash-of-2026"
+    },
+    {
+      "source_hash_sha256": "34cb2892096abac65d8393399e567e18ee39ec635d9473c8203e85d9161a66b2",
+      "source_url": "https://www.leedsunited.com/en/news/daniel-farkes-team-news-after-tricky-week-at-thorp-arch-as-harry-wilson-eyes-another-reunion"
+    },
+    {
+      "source_hash_sha256": "3dcbdfb7ef70f301deea611b2e6b36bc2370c123d501af0de92bd660109700e8",
+      "source_url": "https://www.liverpoolfc.com/news/liverpool-v-tottenham-hotspur-team-news-dec-2026"
+    },
+    {
+      "source_hash_sha256": "879f495dabdfcf43e335fd7667ce6245637fa46b3d01d078c1fcc55754db9f69",
+      "source_url": "https://www.mancity.com/news/mens/manchester-city-v-hull-city-match-report-19-december-63933288"
+    },
+    {
+      "source_hash_sha256": "87242ca2220629593fd6d348dc6aaa69f8acf38bc42558843d0f9cab0680c98b",
+      "source_url": "https://www.nottinghamforest.co.uk/news/2026/december/18/early-team-news--update-from-the-boss/"
+    },
+    {
+      "source_hash_sha256": "526f871ea4fb936b20ea727807d443e3d4b37e6a33a4279884cf5189916dc6d5",
+      "source_url": "https://www.premierleague.com/en/news/4425344/which-players-are-suspended-or-close-to-a-ban-in-fantasy"
+    },
+    {
+      "source_hash_sha256": "dfb5c75a0dbfbd348ae61727bd65e044e1f2283e78ef6f593f687791e22df336",
+      "source_url": "https://www.safc.com/news/2026/december/18/preview--sunderland-host-crystal-palace-at-the-stadium-of-light/"
+    },
+    {
+      "source_hash_sha256": "869be4ccbc6c880b4b3aaf3b66ccc2c4cb45d39ae5be1a62c0df56efba98d0a3",
+      "source_url": "https://www.tottenhamhotspur.com/news/1271724/team-news-jp-and-tonali-available-for-anfield-but-luca-tosin-out"
+    },
+    {
+      "source_hash_sha256": "762201a766c2f196da66baee5889691d4825f787505cddf504a26a1a08fb672f",
+      "source_url": "https://www.tottenhamhotspur.com/news/1271835/confirmed-line-ups-liverpool-vs-spurs"
+    }
+  ],
+  "model": {
+    "display_name": "Composer 2.5",
+    "id": "composer-2.5"
+  },
+  "model_run_sha256": "ef7cc783e69dfbb7abfadcc02a1ec860fb405e1436c90f1b664f54369dd704c3",
+  "observed_at": "2026-12-20T07:00:40Z",
+  "prior_ledger_sha256": "f178bd54aeb7453ea170b4452184260c9b76fcdf2a0e575f929fe8651aa3b9bc",
+  "prompt": {
+    "path": "prompts/daily-news-research/v1.md",
+    "sha256": "aa16a74c772ee86f38f4b4224a62f1bcf63c5048169584e409d8cb4b85c4a380",
+    "version": "v1"
+  },
+  "prompt_sha256_verified": "aa16a74c772ee86f38f4b4224a62f1bcf63c5048169584e409d8cb4b85c4a380",
+  "rejected_claims": [
+    {
+      "candidate_claim_id": "cand-caicedo-available-2026-12-18",
+      "claim_text": "Alonso said Moises Caicedo is fine for the Aston Villa game after a knock against Manchester City and is feeling better.",
+      "club_id": "chelsea",
+      "player_uid": "player:2026-27:159",
+      "reasons": [
+        "recovery must supersede every unresolved absence or doubt"
+      ],
+      "source_url": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-aston-villa?ssoc=1",
+      "why_relevant": "Clears Caicedo availability after midweek knock."
+    },
+    {
+      "candidate_claim_id": "cand-dcl-started-ful-2026-12-19",
+      "claim_text": "Daniel Farke named Dominic Calvert-Lewin in the Leeds starting XI for the Premier League home match against Fulham on 19 December.",
+      "club_id": "leeds",
+      "player_uid": "player:2026-27:346",
+      "reasons": [
+        "recovery must supersede every unresolved absence or doubt"
+      ],
+      "source_url": "https://www.leedsunited.com/en/news/daniel-farke-names-starting-xi-for-final-home-clash-of-2026",
+      "why_relevant": "started_match clears prior foot-knock doubtful note; supports Wissa\u2192Calvert-Lewin replacement for GW17."
+    },
+    {
+      "candidate_claim_id": "cand-tonali-started-liv-2026-12-19",
+      "claim_text": "Official Spurs confirmed line-ups show Sandro Tonali starting against Liverpool after missing Hull.",
+      "club_id": "tottenham",
+      "player_uid": "player:2026-27:455",
+      "reasons": [
+        "recovery must supersede every unresolved absence or doubt"
+      ],
+      "source_url": "https://www.tottenhamhotspur.com/news/1271835/confirmed-line-ups-liverpool-vs-spurs",
+      "why_relevant": "started_match recovery for Tonali after prior pain/illness absence."
+    },
+    {
+      "candidate_claim_id": "cand-vanhecke-started-liv-2026-12-19",
+      "claim_text": "Official Spurs confirmed line-ups show Jan Paul van Hecke starting against Liverpool at Anfield after missing the Hull match through illness.",
+      "club_id": "tottenham",
+      "player_uid": "player:2026-27:112",
+      "reasons": [
+        "recovery must supersede every unresolved absence or doubt"
+      ],
+      "source_url": "https://www.tottenhamhotspur.com/news/1271835/confirmed-line-ups-liverpool-vs-spurs",
+      "why_relevant": "started_match recovery supersedes illness absence; keeps Van Hecke as a starting DEF option for GW17 vs Bournemouth."
+    }
+  ],
+  "resulting_ledger_sha256": "939f197e8d71171e409ad2dd6ed06dc7ea76c0de48895e5c535561520c781bda",
+  "run_id": "composer-2.5:2026-12-20T07:00:40Z",
+  "schema_version": "model-evidence-ingest-audit-v1",
+  "signal_checks": {
+    "acceptance_rate": 0.826087,
+    "accepted_count": 19,
+    "candidate_count": 23,
+    "decision_trace_count": 2,
+    "decision_trace_linked_count": 2,
+    "duplicate_count": 0,
+    "rejected_count": 4,
+    "review_flags": [
+      "model_candidates_rejected"
+    ]
+  },
+  "source_policy": "model_assisted_ephemeral_citation",
+  "status": "degraded"
+}
