@@ -1,0 +1,248 @@
+{
+  "accepted_claim_ids": [
+    "model:610ddaaadbb7359b1f0e3ef0d7fb6b1b063c3cba33c9fbed38d3ffef300cebdc",
+    "model:fbe8398f3a3e23611573bab6d00e1235979c18b160da16811712840ab5a2db77",
+    "model:1ed9fe11e47600dd5aa9d333d81c3b1d3d68fc7d7e76b82792e7a7d644092c15",
+    "model:55e97d77d626f70e1f128f44650a36d0f8ebad628ef20d568f2b250ba718eecc",
+    "model:85f9add0c34362b42e1b2a0a30884c9d5fe9640a3c346e50af7ba6c8a7783b7d",
+    "model:f5050dc9c308407e02c696ee17476408a31d47be7ed105c0798b9d961b771780",
+    "model:752a30b964bec30829079f8f9af95c8827fa4ea97950a1df49b141a26f10aa05",
+    "model:d7dbb786279e06cd0120a8139c73f567ef6111162694bf76b8cccf549aacbdab",
+    "model:23a345f2e0e111059eabd65583a482cefc1810f38f2b9c1e5ddbc1bd35805aa4",
+    "model:5405bc5dc308d0c92061355a2a10d5987f3a403b4cabcd98b7f10ec754396fc9",
+    "model:511f9d75394e805a9689a46b8acc7dc1e93731b76cc536914471f837018ffa9f",
+    "model:fcdf8ee5ed6a4d1917fd38d79622408ee10650d773a045f7d0b5793238037f45",
+    "model:f88a75ffe53f6e0d1187682f5038c37ed26a077cbb5f297e3ec9eb311b6a0027",
+    "model:bd8bbd9b72498c5f1f8843baecdcc7b57b96644180ad654cb8b70284966d999c",
+    "model:fac75dd9270e13fc6e56ae29cff17373d50e29d4a8c5ab4dd8c8cb811c1a4826",
+    "model:d417417837740297f3ce97e0e96d905cb43b78e8970edbd831e33476ae26fac2",
+    "model:8bed74df63cd9e5ca260568397aa4e7cdfaaaed597823dbc343b428a9227e8ee",
+    "model:4fbd5a890e2d25f00fc1f0b017ba1f103114153f49c201e45de688d6d454956a",
+    "model:8426295d3b214041a69ccf070db7686b4cb137483386e9566412b8b96ad37a11",
+    "model:8666b6ba4650ab8b91f2b8db9447c52d8d307705d0182f2c0aea1c78fbedff28",
+    "model:aba1c0b02dcef535226fa0942c83301a671eab1bee83c2b8311ab4cd1830b308",
+    "model:5fccd1a7f2229a2dc3b251c4a75c7b054aa2f243ce93fe537becb750f0cd4fa2",
+    "model:30d96782742c5abcdc550cbff07d318ae22260a3db3fff510737cd3d898eaec3",
+    "model:296699a6bbc22ac7f31b68c79b939551e9f7f15a4e85558545c71a14e56d4220",
+    "model:cb96187fb0082db0f3b7074d099c1366dae4e2dffe5aeff2729705ce7e1f9501",
+    "model:aaeaf62ea62fda22ba36db7db1d746b9790400bb385a0e2467b2f82fe7aa60e7",
+    "model:78019462f675832cc428f60fc8275e7cf0519add6f703ff726a5a928a8f6bf36",
+    "model:7c5ef083d91094b70bf570c2c3c8c40e28eef0a310d3fa28257f022c33674926"
+  ],
+  "available_at": "2026-12-21T07:45:00Z",
+  "bound_packet_sha256": "65eba1feb8c6f6f9707789e0cbf6533baf9fdffa57ac872e10b8bc6badcd3651",
+  "candidate_claim_bindings": {
+    "cand-aaronson-out-2026-12-18": "model:610ddaaadbb7359b1f0e3ef0d7fb6b1b063c3cba33c9fbed38d3ffef300cebdc",
+    "cand-ampadu-susp-2026-12-20": "model:296699a6bbc22ac7f31b68c79b939551e9f7f15a4e85558545c71a14e56d4220",
+    "cand-araujo-susp-2026-12-20": "model:8666b6ba4650ab8b91f2b8db9447c52d8d307705d0182f2c0aea1c78fbedff28",
+    "cand-bogle-started-ful-2026-12-19": "model:d417417837740297f3ce97e0e96d905cb43b78e8970edbd831e33476ae26fac2",
+    "cand-dunk-out-2026-12-20": "model:8426295d3b214041a69ccf070db7686b4cb137483386e9566412b8b96ad37a11",
+    "cand-emegha-out-2026-12-18": "model:fbe8398f3a3e23611573bab6d00e1235979c18b160da16811712840ab5a2db77",
+    "cand-evanilson-started-cov-2026-12-19": "model:8bed74df63cd9e5ca260568397aa4e7cdfaaaed597823dbc343b428a9227e8ee",
+    "cand-gabriel-started-mun-2026-12-20": "model:cb96187fb0082db0f3b7074d099c1366dae4e2dffe5aeff2729705ce7e1f9501",
+    "cand-goretzka-out-2026-12-18": "model:d7dbb786279e06cd0120a8139c73f567ef6111162694bf76b8cccf549aacbdab",
+    "cand-gravenberch-out-2026-12-20": "model:aba1c0b02dcef535226fa0942c83301a671eab1bee83c2b8311ab4cd1830b308",
+    "cand-haaland-started-hull-2026-12-19": "model:4fbd5a890e2d25f00fc1f0b017ba1f103114153f49c201e45de688d6d454956a",
+    "cand-igor-jesus-fit-2026-12-18": "model:23a345f2e0e111059eabd65583a482cefc1810f38f2b9c1e5ddbc1bd35805aa4",
+    "cand-jp-doubt-2026-12-18": "model:1ed9fe11e47600dd5aa9d333d81c3b1d3d68fc7d7e76b82792e7a7d644092c15",
+    "cand-kelleher-susp-2026-12-20": "model:aaeaf62ea62fda22ba36db7db1d746b9790400bb385a0e2467b2f82fe7aa60e7",
+    "cand-king-out-2026-12-18": "model:55e97d77d626f70e1f128f44650a36d0f8ebad628ef20d568f2b250ba718eecc",
+    "cand-lefee-doubt-2026-12-18": "model:85f9add0c34362b42e1b2a0a30884c9d5fe9640a3c346e50af7ba6c8a7783b7d",
+    "cand-lindelof-out-2026-12-18": "model:5405bc5dc308d0c92061355a2a10d5987f3a403b4cabcd98b7f10ec754396fc9",
+    "cand-mitchell-out-2026-12-18": "model:511f9d75394e805a9689a46b8acc7dc1e93731b76cc536914471f837018ffa9f",
+    "cand-okafor-out-2026-12-18": "model:f5050dc9c308407e02c696ee17476408a31d47be7ed105c0798b9d961b771780",
+    "cand-robinson-susp-2026-12-20": "model:78019462f675832cc428f60fc8275e7cf0519add6f703ff726a5a928a8f6bf36",
+    "cand-saka-out-2026-12-18": "model:fcdf8ee5ed6a4d1917fd38d79622408ee10650d773a045f7d0b5793238037f45",
+    "cand-sessegnon-out-2026-12-18": "model:752a30b964bec30829079f8f9af95c8827fa4ea97950a1df49b141a26f10aa05",
+    "cand-tosin-out-2026-12-18": "model:f88a75ffe53f6e0d1187682f5038c37ed26a077cbb5f297e3ec9eb311b6a0027",
+    "cand-verbruggen-started-ips-2026-12-20": "model:30d96782742c5abcdc550cbff07d318ae22260a3db3fff510737cd3d898eaec3",
+    "cand-virgil-doubt-2026-12-20": "model:5fccd1a7f2229a2dc3b251c4a75c7b054aa2f243ce93fe537becb750f0cd4fa2",
+    "cand-wilson-out-2026-12-18": "model:fac75dd9270e13fc6e56ae29cff17373d50e29d4a8c5ab4dd8c8cb811c1a4826",
+    "cand-wissa-susp-2026-12-20": "model:7c5ef083d91094b70bf570c2c3c8c40e28eef0a310d3fa28257f022c33674926",
+    "cand-wood-out-2026-12-18": "model:bd8bbd9b72498c5f1f8843baecdcc7b57b96644180ad654cb8b70284966d999c"
+  },
+  "content_sha256": "54d215327adc1e523b467961e31c2d74e6fc45c3bcd12d378e12baf64fb6a9a6",
+  "coverage": {
+    "catalogue_club_count": 21,
+    "coverage_gaps": [],
+    "searched_club_count": 21,
+    "watchlist_player_count": 258
+  },
+  "decision_trace": [
+    {
+      "alternatives_rejected": [
+        "Re-emit Van Hecke/Tonali/DCL/Caicedo available after prior supersession rejects",
+        "Emit Semenyo or Gakpo available",
+        "Treat Arteta Saka training optimism as available"
+      ],
+      "boundary_id": "lane-a-claim-selection",
+      "confidence": 0.84,
+      "conflicting_claim_ids": [],
+      "decision": "Admit suspension refreshes (Wissa/Araujo/Ampadu/Kelleher/Robinson), injury outs, JP doubtful, Igor declared_fit, Haaland/Bogle/Evanilson/Verbruggen/Gabriel/Bruno started_match; skip Van Hecke/Tonali/DCL/Caicedo/Semenyo available",
+      "falsifiers": [
+        "Host rejects started_match refreshes as duplicates only",
+        "Alonso starts Jo\u00e3o Pedro vs Villa and owner revisits JP lock",
+        "Frank names Mitchell in a festive XI",
+        "Wissa suspension reversed"
+      ],
+      "rationale": "72h gate from 2026-12-21T07:02:00Z. Avoid re-emitting available recoveries that failed supersession on 20 Dec. Prefer official PL Fantasy suspension list plus club pages. Keep Jo\u00e3o Pedro doubtful despite training optimism ahead of Monday Villa.",
+      "supporting_claim_ids": [
+        "model:7c5ef083d91094b70bf570c2c3c8c40e28eef0a310d3fa28257f022c33674926",
+        "model:8666b6ba4650ab8b91f2b8db9447c52d8d307705d0182f2c0aea1c78fbedff28",
+        "model:296699a6bbc22ac7f31b68c79b939551e9f7f15a4e85558545c71a14e56d4220",
+        "model:aaeaf62ea62fda22ba36db7db1d746b9790400bb385a0e2467b2f82fe7aa60e7",
+        "model:78019462f675832cc428f60fc8275e7cf0519add6f703ff726a5a928a8f6bf36",
+        "model:5fccd1a7f2229a2dc3b251c4a75c7b054aa2f243ce93fe537becb750f0cd4fa2",
+        "model:aba1c0b02dcef535226fa0942c83301a671eab1bee83c2b8311ab4cd1830b308",
+        "model:8426295d3b214041a69ccf070db7686b4cb137483386e9566412b8b96ad37a11",
+        "model:511f9d75394e805a9689a46b8acc7dc1e93731b76cc536914471f837018ffa9f",
+        "model:fcdf8ee5ed6a4d1917fd38d79622408ee10650d773a045f7d0b5793238037f45",
+        "model:1ed9fe11e47600dd5aa9d333d81c3b1d3d68fc7d7e76b82792e7a7d644092c15",
+        "model:fbe8398f3a3e23611573bab6d00e1235979c18b160da16811712840ab5a2db77",
+        "model:5405bc5dc308d0c92061355a2a10d5987f3a403b4cabcd98b7f10ec754396fc9",
+        "model:d7dbb786279e06cd0120a8139c73f567ef6111162694bf76b8cccf549aacbdab",
+        "model:bd8bbd9b72498c5f1f8843baecdcc7b57b96644180ad654cb8b70284966d999c",
+        "model:23a345f2e0e111059eabd65583a482cefc1810f38f2b9c1e5ddbc1bd35805aa4",
+        "model:fac75dd9270e13fc6e56ae29cff17373d50e29d4a8c5ab4dd8c8cb811c1a4826",
+        "model:610ddaaadbb7359b1f0e3ef0d7fb6b1b063c3cba33c9fbed38d3ffef300cebdc",
+        "model:f5050dc9c308407e02c696ee17476408a31d47be7ed105c0798b9d961b771780",
+        "model:f88a75ffe53f6e0d1187682f5038c37ed26a077cbb5f297e3ec9eb311b6a0027",
+        "model:4fbd5a890e2d25f00fc1f0b017ba1f103114153f49c201e45de688d6d454956a",
+        "model:d417417837740297f3ce97e0e96d905cb43b78e8970edbd831e33476ae26fac2",
+        "model:8bed74df63cd9e5ca260568397aa4e7cdfaaaed597823dbc343b428a9227e8ee",
+        "model:30d96782742c5abcdc550cbff07d318ae22260a3db3fff510737cd3d898eaec3",
+        "model:cb96187fb0082db0f3b7074d099c1366dae4e2dffe5aeff2729705ce7e1f9501",
+        "model:55e97d77d626f70e1f128f44650a36d0f8ebad628ef20d568f2b250ba718eecc",
+        "model:752a30b964bec30829079f8f9af95c8827fa4ea97950a1df49b141a26f10aa05",
+        "model:85f9add0c34362b42e1b2a0a30884c9d5fe9640a3c346e50af7ba6c8a7783b7d"
+      ]
+    },
+    {
+      "alternatives_rejected": [
+        "Reverse JP\u2192Evanilson",
+        "Force Barnes/Wirtz/Jackson into XV for the Wissa hole"
+      ],
+      "boundary_id": "wissa-replacement-hold",
+      "confidence": 0.88,
+      "conflicting_claim_ids": [],
+      "decision": "Keep Wissa unavailable for GW17; hold Calvert-Lewin as reconstructed FWD replacement without re-emitting DCL available",
+      "falsifiers": [
+        "Wissa ban overturned",
+        "DCL injured before Boxing Day",
+        "Owner prefers FH17"
+      ],
+      "rationale": "PL suspension list still lists Wissa for GW17. DCL available was rejected 20 Dec on supersession; advisory still uses Leeds XI + FPL a/100% / ep_next outside ledger admit.",
+      "supporting_claim_ids": [
+        "model:7c5ef083d91094b70bf570c2c3c8c40e28eef0a310d3fa28257f022c33674926",
+        "model:1ed9fe11e47600dd5aa9d333d81c3b1d3d68fc7d7e76b82792e7a7d644092c15",
+        "model:8bed74df63cd9e5ca260568397aa4e7cdfaaaed597823dbc343b428a9227e8ee"
+      ]
+    }
+  ],
+  "discovery_binding_verified": true,
+  "discovery_sha256": "9ae55a5dc117e75983149bbe23cf21d527b38c43cabbbab3a6da2524d33013a5",
+  "duplicate_claim_ids": [],
+  "fetched_documents": [
+    {
+      "source_hash_sha256": "276c9ff1bb2b93ca6ca0254443bdacce35b378c23b0b4ee1cc780f9d7f3b934d",
+      "source_url": "https://www.afcb.co.uk/news/2026/december/19/team-news--/"
+    },
+    {
+      "source_hash_sha256": "c6fcee2fe8c4d82f6fcc7dfa647e97e832da92feaf439bc1e69e86220f009c81",
+      "source_url": "https://www.arsenal.com/news/every-word-of-mikels-pre-manchester-united-press-conference-aP4sq3h9x6Mk"
+    },
+    {
+      "source_hash_sha256": "4288d391f4565e280316c4c31a964167faa228c97d4b0b96750359eca3393c5a",
+      "source_url": "https://www.arsenal.com/news/team-news-konsa-and-hincapie-come-into-defence-amjaq6t9ymZu"
+    },
+    {
+      "source_hash_sha256": "59e5a43d878de654e8cd7191f7f364fe4a29bb2d4ec3fd1df6051d8d91ae8380",
+      "source_url": "https://www.avfc.co.uk/news/2026/december/18/prematch-team-news-for-chelsea-clash/"
+    },
+    {
+      "source_hash_sha256": "90a978258212f570819d029b2d84a833bee619e2add0b918d6f5954eda4d4719",
+      "source_url": "https://www.brentfordfc.com/en/news/first-team-brentford-v-newcastle-united-team-news-injury-update"
+    },
+    {
+      "source_hash_sha256": "6fda820d9c6a0ee768594c89948e091655593cc60f1035287ad7b1dee37e731e",
+      "source_url": "https://www.brightonandhovealbion.com/media-article/every-word-from-fabian-hurzelers-pre-ipswich-press-conference"
+    },
+    {
+      "source_hash_sha256": "4221631a01b328eb201b1931332e61626a2994a652b993f4f338398163d55fbe",
+      "source_url": "https://www.brightonandhovealbion.com/media-article/team-news-brighton-v-ipswich-december-2026"
+    },
+    {
+      "source_hash_sha256": "961801b97fea36f3acf46e57399b75f3d7c0aecb9b466737484bf48d907ddc44",
+      "source_url": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-aston-villa?ssoc=1"
+    },
+    {
+      "source_hash_sha256": "12bdf667a2fcafe6fd0d9789e61bbcd79fcd7e8eb1d1820de0e92a9552c4a732",
+      "source_url": "https://www.cpfc.co.uk/news/first-team/team-news-frank-updates-ahead-of-sunderland-test/"
+    },
+    {
+      "source_hash_sha256": "4c02ba8fb46e3bba085fdd424197d882469f7ee77195698dfd04103ec787844f",
+      "source_url": "https://www.fulhamfc.com/news/2026/december/18/matchday-preview-leeds/"
+    },
+    {
+      "source_hash_sha256": "7d1e37b3431a9176475f7b919ca144d46366cb0d7f1832e0b5484ee0270f9c72",
+      "source_url": "https://www.leedsunited.com/en/news/daniel-farke-names-starting-xi-for-final-home-clash-of-2026"
+    },
+    {
+      "source_hash_sha256": "8070e642691fb1b89e143b07d1ffc53e187816d7861f064943bd55338996fb35",
+      "source_url": "https://www.leedsunited.com/en/news/daniel-farkes-team-news-after-tricky-week-at-thorp-arch-as-harry-wilson-eyes-another-reunion"
+    },
+    {
+      "source_hash_sha256": "cd4b0ad2db59c87bf750f6879bc6f4e253920e3c62b99b06b5db903cf1038d11",
+      "source_url": "https://www.liverpoolfc.com/news/liverpools-injury-list-suspensions-and-availability"
+    },
+    {
+      "source_hash_sha256": "fad6d3159190248c9e5aca5f044c81273d418e91955210addced03779aed4fa0",
+      "source_url": "https://www.mancity.com/news/mens/manchester-city-v-hull-city-match-report-19-december-63933288"
+    },
+    {
+      "source_hash_sha256": "741eb08e0acfe57b2f78e06b6234f42ce6345d1f210c992d8218c3fbc5a9ddb7",
+      "source_url": "https://www.nottinghamforest.co.uk/news/2026/december/18/early-team-news--update-from-the-boss/"
+    },
+    {
+      "source_hash_sha256": "78e64be30c81cc5822766da9fe10188ea4d3008a7abe72d0e8b9a86a81be5bba",
+      "source_url": "https://www.premierleague.com/en/news/4425344/which-players-are-suspended-or-close-to-a-ban-in-fantasy"
+    },
+    {
+      "source_hash_sha256": "ecea2dc79b23c8829cdb71ad5145490036b83dacb0f501ae22e983a57e60706a",
+      "source_url": "https://www.safc.com/news/2026/december/18/preview--sunderland-host-crystal-palace-at-the-stadium-of-light/"
+    },
+    {
+      "source_hash_sha256": "a09c04e56dfc50e1ed06582a6f39ea77e5c5920331947e9780da359514656fc5",
+      "source_url": "https://www.tottenhamhotspur.com/news/1271724/team-news-jp-and-tonali-available-for-anfield-but-luca-tosin-out"
+    }
+  ],
+  "model": {
+    "display_name": "Composer 2.5",
+    "id": "composer-2.5"
+  },
+  "model_run_sha256": "11ab74f7a924d02a78b26cb8d4500f39e7666c666386fef195bb28c66909945b",
+  "observed_at": "2026-12-21T07:02:00Z",
+  "prior_ledger_sha256": "939f197e8d71171e409ad2dd6ed06dc7ea76c0de48895e5c535561520c781bda",
+  "prompt": {
+    "path": "prompts/daily-news-research/v1.md",
+    "sha256": "aa16a74c772ee86f38f4b4224a62f1bcf63c5048169584e409d8cb4b85c4a380",
+    "version": "v1"
+  },
+  "prompt_sha256_verified": "aa16a74c772ee86f38f4b4224a62f1bcf63c5048169584e409d8cb4b85c4a380",
+  "rejected_claims": [],
+  "resulting_ledger_sha256": "6c09935bc2fcd33cc1c6199e60323158627c16dd5da5f46646e505c0191367f7",
+  "run_id": "composer-2.5:2026-12-21T07:02:00Z",
+  "schema_version": "model-evidence-ingest-audit-v1",
+  "signal_checks": {
+    "acceptance_rate": 1.0,
+    "accepted_count": 28,
+    "candidate_count": 28,
+    "decision_trace_count": 2,
+    "decision_trace_linked_count": 2,
+    "duplicate_count": 0,
+    "rejected_count": 0,
+    "review_flags": []
+  },
+  "source_policy": "model_assisted_ephemeral_citation",
+  "status": "complete"
+}
