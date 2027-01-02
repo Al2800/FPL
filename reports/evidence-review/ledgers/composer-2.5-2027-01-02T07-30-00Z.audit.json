@@ -1,0 +1,80 @@
+{
+  "accepted_claim_ids": [
+    "model:612db3dec746d62c5b4a4ac4ce42b6ddae88cb1c8e7e06e06637ceee488b0d9d",
+    "model:a8d0832e55b47908cb8c3d694622bbe6151de485152b3c2a5f0003a824e4554d"
+  ],
+  "available_at": "2027-01-02T07:40:00Z",
+  "bound_packet_sha256": "65eba1feb8c6f6f9707789e0cbf6533baf9fdffa57ac872e10b8bc6badcd3651",
+  "candidate_claim_bindings": {
+    "retry-01": "model:a8d0832e55b47908cb8c3d694622bbe6151de485152b3c2a5f0003a824e4554d",
+    "retry-02": "model:612db3dec746d62c5b4a4ac4ce42b6ddae88cb1c8e7e06e06637ceee488b0d9d"
+  },
+  "content_sha256": "9d859e105f5d563fa91752664102ec5160e03d744c464affe39bb8eee03892d7",
+  "coverage": {
+    "catalogue_club_count": 21,
+    "coverage_gaps": [],
+    "searched_club_count": 21,
+    "watchlist_player_count": 294
+  },
+  "decision_trace": [
+    {
+      "alternatives_rejected": [
+        "Force Okafor available",
+        "Re-emit Palestra via non-discovery URL"
+      ],
+      "boundary_id": "okafor-retry",
+      "confidence": 0.88,
+      "conflicting_claim_ids": [],
+      "decision": "Retry Okafor as minutes_role doubtful after available/started_match failed supersession; skip stale Chelsea Palestra URL outside discovery",
+      "falsifiers": [
+        "Farke confirms Okafor nailed 90' for GW20"
+      ],
+      "rationale": "Host rejected available recovery without full negative supersession; FT report supports managed minutes rather than a clean available recover.",
+      "supporting_claim_ids": [
+        "model:a8d0832e55b47908cb8c3d694622bbe6151de485152b3c2a5f0003a824e4554d"
+      ]
+    }
+  ],
+  "discovery_binding_verified": true,
+  "discovery_sha256": "7831ee30dd79920a0ecbf7c3748312154c0cf8445e39f66d58cab05bc5a5b76f",
+  "duplicate_claim_ids": [],
+  "fetched_documents": [
+    {
+      "source_hash_sha256": "7ef01764e76147f81fa32f9831cb6ff5f7e1a487b47ec66fcabe9524a7e14ad0",
+      "source_url": "https://www.leedsunited.com/en/news/full-time-report-as-leeds-united-blow-everton-away-in-stellar-first-half"
+    },
+    {
+      "source_hash_sha256": "5aedbb7ce1d0b2c223e50dec8ec8f145865f3ce8cfc056cbcc26dfb4a5509589",
+      "source_url": "https://www.nottinghamforest.co.uk/news/2026/december/30/team-news---glasner-makes-three-changes-at-st--james--park/"
+    }
+  ],
+  "model": {
+    "display_name": "Composer 2.5",
+    "id": "composer-2.5"
+  },
+  "model_run_sha256": "8fd71e738a9ac464b827139071680de11fc8734e4e5612f780c5ea68b7fced13",
+  "observed_at": "2027-01-02T07:30:00Z",
+  "prior_ledger_sha256": "98621dc4952c82d57b39647aaa7147bcdcfb133d2e980fe59e645befbf2a60c5",
+  "prompt": {
+    "path": "prompts/daily-news-research/v1.md",
+    "sha256": "aa16a74c772ee86f38f4b4224a62f1bcf63c5048169584e409d8cb4b85c4a380",
+    "version": "v1"
+  },
+  "prompt_sha256_verified": "aa16a74c772ee86f38f4b4224a62f1bcf63c5048169584e409d8cb4b85c4a380",
+  "rejected_claims": [],
+  "resulting_ledger_sha256": "23a2fd8d0d8d439f0b61f8076d9021e331aca871e1b4c8996c181bbe06c5fae8",
+  "run_id": "composer-2.5:2027-01-02T07:30:00Z",
+  "schema_version": "model-evidence-ingest-audit-v1",
+  "signal_checks": {
+    "acceptance_rate": 1.0,
+    "accepted_count": 2,
+    "candidate_count": 2,
+    "decision_trace_count": 1,
+    "decision_trace_linked_count": 1,
+    "duplicate_count": 0,
+    "rejected_count": 0,
+    "review_flags": []
+  },
+  "source_policy": "model_assisted_ephemeral_citation",
+  "status": "complete"
+}
